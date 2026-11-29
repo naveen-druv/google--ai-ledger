@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      "colors": {
+        "surface-dim": "#131313",
+        "primary-fixed-dim": "#c6c6c7",
+        "on-tertiary-fixed": "#1b1c1c",
+        "surface-variant": "#353534",
+        "on-primary-fixed": "#1a1c1c",
+        "primary": "#ffffff",
+        "surface-tint": "#c6c6c7",
+        "surface-container-lowest": "#0e0e0e",
+        "inverse-surface": "#e5e2e1",
+        "tertiary-fixed": "#e4e2e1",
+        "surface-container-high": "#2a2a2a",
+        "tertiary": "#ffffff",
+        "on-primary": "#2f3131",
+        "on-error-container": "#ffdad6",
+        "on-tertiary": "#303030",
+        "on-secondary-fixed-variant": "#464747",
+        "on-primary-fixed-variant": "#454747",
+        "on-surface-variant": "#c4c7c8",
+        "secondary-container": "#464747",
+        "outline-variant": "#444748",
+        "error": "#ffb4ab",
+        "on-tertiary-container": "#656464",
+        "tertiary-container": "#e4e2e1",
+        "on-surface": "#e5e2e1",
+        "on-background": "#e5e2e1",
+        "inverse-primary": "#5d5f5f",
+        "secondary-fixed": "#e3e2e2",
+        "surface-container-low": "#1c1b1b",
+        "error-container": "#93000a",
+        "surface": "#131313",
+        "outline": "#8e9192",
+        "surface-container-highest": "#353534",
+        "surface-container": "#201f1f",
+        "secondary": "#c7c6c6",
+        "background": "#131313",
+        "on-secondary-container": "#b5b5b5",
+        "inverse-on-surface": "#313030",
+        "tertiary-fixed-dim": "#c8c6c6",
+        "on-error": "#690005",
+        "on-secondary": "#2f3031",
+        "on-secondary-fixed": "#1b1c1c",
+        "on-tertiary-fixed-variant": "#474747",
+        "surface-bright": "#3a3939",
+        "on-primary-container": "#636565",
+        "primary-fixed": "#e2e2e2",
+        "primary-container": "#e2e2e2",
+        "secondary-fixed-dim": "#c7c6c6"
+      },
+      "borderRadius": {
+        "DEFAULT": "0.125rem",
+        "lg": "0.25rem",
+        "xl": "0.5rem",
+        "full": "0.75rem"
+      },
+      "spacing": {
+        "space-md": "1rem",
+        "space-lg": "1.5rem",
+        "space-sm": "0.5rem",
+        "margin-mobile": "1.25rem",
+        "gutter-mobile": "1rem",
+        "space-xl": "2.5rem",
+        "margin": "3rem",
+        "gutter": "1.5rem",
+        "space-xs": "0.25rem"
+      },
+      "fontFamily": {
+        "headline-sm": [
+          "Space Grotesk"
+        ],
+        "display-hero": [
+          "Space Grotesk"
+        ],
+        "body-sm": [
+          "Geist"
+        ],
+        "label-caps": [
+          "JetBrains Mono"
+        ],
+        "financial-display-mobile": [
+          "JetBrains Mono"
+        ],
+        "headline-lg-mobile": [
+          "Space Grotesk"
+        ],
+        "headline-md": [
+          "Space Grotesk"
+        ],
+        "label-sm": [
+          "JetBrains Mono"
+        ],
+        "financial-display": [
+          "JetBrains Mono"
+        ],
+        "body-md": [
+          "Geist"
+        ],
+        "financial-row": [
+          "JetBrains Mono"
+        ],
+        "body-lg": [
+          "Geist"
+        ],
+        "headline-lg": [
+          "Space Grotesk"
+        ],
+        "display-hero-mobile": [
+          "Space Grotesk"
+        ]
+      },
+      "fontSize": {
+        "headline-sm": [
+          "20px",
+          {
+            "lineHeight": "28px",
+            "letterSpacing": "-0.01em",
+            "fontWeight": "500"
+          }
+        ],
+        "display-hero": [
+          "56px",
+          {
+            "lineHeight": "64px",
+            "letterSpacing": "-0.04em",
+            "fontWeight": "700"
+          }
+        ],
+        "body-sm": [
+          "13px",
+          {
+            "lineHeight": "18px",
+            "letterSpacing": "0em",
+            "fontWeight": "400"
+          }
+        ],
+        "label-caps": [
+          "11px",
+          {
+            "lineHeight": "16px",
+            "letterSpacing": "0.12em",
+            "fontWeight": "600"
+          }
+        ],
+        "financial-display-mobile": [
+          "24px",
+          {
+            "lineHeight": "32px",
+            "letterSpacing": "-0.02em",
+            "fontWeight": "600"
+          }
+        ],
+        "headline-lg-mobile": [
+          "28px",
+          {
+            "lineHeight": "36px",
+            "letterSpacing": "-0.02em",
+            "fontWeight": "600"
+          }
+        ],
+        "headline-md": [
+          "24px",
+          {
+            "lineHeight": "32px",
+            "letterSpacing": "-0.02em",
+            "fontWeight": "600"
+          }
+        ],
+        "label-sm": [
+          "10px",
+          {
+            "lineHeight": "14px",
+            "letterSpacing": "0.06em",
+            "fontWeight": "500"
+          }
+        ],
+        "financial-display": [
+          "32px",
+          {
+            "lineHeight": "40px",
+            "letterSpacing": "-0.02em",
+            "fontWeight": "600"
+          }
+        ],
+        "body-md": [
+          "15px",
+          {
+            "lineHeight": "22px",
+            "letterSpacing": "0em",
+            "fontWeight": "400"
+          }
+        ],
+        "financial-row": [
+          "14px",
+          {
+            "lineHeight": "20px",
+            "letterSpacing": "0em",
+            "fontWeight": "500"
+          }
+        ],
+        "body-lg": [
+          "18px",
+          {
+            "lineHeight": "28px",
+            "letterSpacing": "-0.01em",
+            "fontWeight": "400"
+          }
+        ],
+        "headline-lg": [
+          "36px",
+          {
+            "lineHeight": "44px",
+            "letterSpacing": "-0.03em",
+            "fontWeight": "600"
+          }
+        ],
+        "display-hero-mobile": [
+          "36px",
+          {
+            "lineHeight": "44px",
+            "letterSpacing": "-0.03em",
+            "fontWeight": "700"
+          }
+        ]
+      }
+    }
+  }
+};</script></head><body class="bg-background text-on-surface font-body-md text-body-md antialiased"><aside class="fixed left-0 top-0 h-screen w-72 bg-surface-container-lowest border-r border-outline-variant/30 z-50 flex flex-col justify-between transition-all duration-300"><div class="flex flex-col"><div class="h-16 px-space-lg flex items-center justify-between border-b border-outline-variant/30"><div class="flex items-center gap-space-sm"><img alt="Monolith Ledger Brandmark" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrD26UijCihWCWjpSrX1O4GycWSSYDq5wqsYFWOO9EeWJZnT1CAJAWeDOQiAIZT6SKxEspCuRM4HPFFi-bMry8pwj_Xd_ptD3NU2R5CJri0R_GLIs6uYGjuReshWoDzUfWXzjVDJWIGOQnnZ8BwVoPUnIw-0-LyWkju1F1LkaDgnkfGcyeztcosjP2Lec09SfPcm9rg5GfgjR-RMxdpjOkbA3QdHuQ1cVrQqMWYtDtavhA"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm uppercase tracking-widest text-primary">MONOLITH</span><span class="font-label-sm text-label-sm text-on-surface-variant tracking-widest">LEDGER / IN</span></div></div><span class="px-space-xs py-0.5 border border-outline-variant/50 font-label-sm text-label-sm text-on-surface-variant rounded-DEFAULT">PRO</span></div><div class="p-space-md border-b border-outline-variant/20 bg-surface-container-low/40"><div class="flex items-center justify-between text-on-surface-variant font-label-caps text-label-caps mb-space-xs"><span>PORTFOLIO VALUATION</span><button class="hover:text-primary transition-colors" type="button"><span class="material-symbols-outlined text-[16px]">visibility</span></button></div><div class="font-financial-row text-financial-row font-semibold text-primary tracking-tight tabular-nums flex items-baseline justify-between"><span>₹ 1,48,25,400</span><span class="font-label-sm text-label-sm text-on-surface-variant font-normal">+14.2% YTD</span></div></div><nav class="flex flex-col py-space-md gap-0.5" data-active-classes="bg-surface-container-high text-primary border-l-2 border-primary"><a class="flex items-center gap-space-md px-space-lg py-space-sm text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-sm text-body-sm" data-path="overview" href="#"><span class="material-symbols-outlined text-[20px]">grid_view</span><span>Overview</span></a><a class="flex items-center gap-space-md px-space-lg py-space-sm text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-sm text-body-sm" data-path="accounts-and-loans" href="#"><span class="material-symbols-outlined text-[20px]">account_balance</span><span>Accounts &amp; Loans</span></a><a class="flex items-center gap-space-md px-space-lg py-space-sm text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-sm text-body-sm" data-path="double-entry-ledger" href="#"><span class="material-symbols-outlined text-[20px]">receipt_long</span><span>Double-Entry Ledger</span></a><a aria-current="page" class="flex items-center gap-space-md px-space-lg py-space-sm transition-colors font-body-sm bg-surface-container-high text-primary border-l-2 border-primary" data-path="import-statements" href="#"><span class="material-symbols-outlined text-[20px]">file_download</span><span>Import Statements</span></a><a class="flex items-center gap-space-md px-space-lg py-space-sm text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-sm text-body-sm" data-path="categories-and-budgets" href="#"><span class="material-symbols-outlined text-[20px]">pie_chart</span><span>Categories &amp; Budgets</span></a><a class="flex items-center gap-space-md px-space-lg py-space-sm text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-sm text-body-sm" data-path="security-and-profile" href="#"><span class="material-symbols-outlined text-[20px]">verified_user</span><span>Security &amp; Profile</span></a></nav></div><div class="p-space-md border-t border-outline-variant/30 flex flex-col gap-space-md bg-surface-container-lowest"><div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm border border-outline-variant/30 px-space-sm py-1 rounded-DEFAULT bg-surface-container-low"><div class="flex items-center gap-space-xs"><span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span><span>SQLITE ENCRYPTED</span></div><span class="font-label-sm text-label-sm text-primary tabular-nums">1.4 GB</span></div><div class="flex items-center justify-between pt-space-xs"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-on-surface-variant text-[18px]">lock</span><span class="font-label-sm text-label-sm text-on-surface-variant">RESERVE: 100% IN</span></div><button class="text-on-surface-variant hover:text-primary transition-colors" title="Collapse Sidebar" type="button"><span class="material-symbols-outlined text-[20px]">keyboard_double_arrow_left</span></button></div></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-md border-b border-outline-variant/30 z-40 flex items-center justify-between px-space-xl"><div class="flex items-center gap-space-lg"><div class="flex items-center gap-space-sm text-on-surface-variant font-label-caps text-label-caps"><span class="material-symbols-outlined text-[16px] text-primary">security</span><span>VAULT ACTIVE</span><span class="text-outline-variant">•</span><span class="text-on-surface-variant">DEVICE: MACBOOK PRO (BENGALURU)</span></div></div><div class="flex items-center gap-space-md"><div class="hidden xl:flex items-center gap-space-xs border border-outline-variant/40 px-space-sm py-1 rounded-DEFAULT bg-surface-container-low"><span class="font-label-sm text-label-sm text-on-surface-variant">NET WORTH:</span><span class="font-financial-row text-financial-row font-medium text-primary tabular-nums">₹ 1,48,25,400</span><button class="ml-1 text-on-surface-variant hover:text-primary transition-colors" type="button"><span class="material-symbols-outlined text-[16px]">visibility</span></button></div><button class="flex items-center gap-space-xs bg-primary text-on-primary px-space-md py-1.5 rounded-DEFAULT font-label-caps text-label-caps hover:bg-secondary transition-colors" type="button"><span class="material-symbols-outlined text-[16px]">add</span><span>NEW TRANSACTION</span></button><div class="h-5 w-px bg-outline-variant/30"></div><button class="p-1.5 text-on-surface-variant hover:text-primary transition-colors" title="Toggle Theme" type="button"><span class="material-symbols-outlined text-[20px]">dark_mode</span></button><div class="flex items-center gap-space-sm pl-space-xs"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="hidden md:flex flex-col"><span class="font-label-caps text-label-caps text-primary leading-none">ARJUN RAO</span><span class="font-label-sm text-label-sm text-on-surface-variant">SOVEREIGN TIER</span></div></div></div></header><main class="relative pt-16 min-h-screen bg-background w-full px-gutter"><div class="flex flex-col w-full pb-space-xl">
+<!-- Status & Context Header Strip -->
+<section class="w-full mb-space-lg">
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-md pb-space-md">
+<div>
+<div class="flex items-center gap-space-xs font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest mb-space-xs">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span>INGESTION PIPELINE // PARSING ENGINE v2.4</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-primary tracking-tight">Statement Ingestion &amp; Staging</h1>
+</div>
+<div class="flex items-center gap-space-md">
+<div class="bg-surface-container-high px-space-md py-space-xs rounded-DEFAULT flex items-center gap-space-sm shadow-sm">
+<span class="font-label-caps text-label-caps text-on-surface-variant">STAGING QUEUE</span>
+<span class="font-financial-row text-financial-row font-semibold text-primary tabular-nums">18</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">UNCOMMITTED TXNS</span>
+</div>
+<div class="hidden sm:flex items-center gap-space-xs bg-surface-container-low px-space-md py-space-xs rounded-DEFAULT">
+<span class="material-symbols-outlined text-[16px] text-primary">verified</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">SHA-256 PARSER HEALTH: OK</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Ingestion Configuration & Upload Dropzone Bento -->
+<section class="grid grid-cols-1 xl:grid-cols-12 gap-gutter mb-space-xl">
+<!-- Left Configuration Module (5 cols) -->
+<div class="xl:col-span-5 bg-surface-container-low p-space-lg rounded-DEFAULT flex flex-col justify-between shadow-md">
+<div>
+<div class="flex items-center justify-between mb-space-md">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Target Source Mapping</span>
+<span class="font-label-sm text-label-sm px-space-xs py-0.5 bg-surface-container-high text-primary rounded-DEFAULT">DIRECT IMPORT</span>
+</div>
+<div class="space-y-space-md">
+<!-- Institution & Account Dropdown -->
+<div>
+<label class="block font-label-caps text-label-caps text-on-surface-variant uppercase mb-space-xs">Target Bank / Credit Account</label>
+<div class="relative">
+<select class="w-full bg-surface-container-high text-primary font-body-md text-body-md px-space-md py-2.5 rounded-DEFAULT appearance-none focus:outline-none focus:ring-1 focus:ring-primary cursor-pointer">
+<option value="axis-magnus">Axis Bank - Magnus Credit Card (...1092)</option>
+<option value="icici-wealth">ICICI Wealth Savings Account (...9044)</option>
+<option value="lic-housing">LIC Housing Finance Loan Ledger (...3012)</option>
+<option value="hdfc-regalia">HDFC Regalia Gold (...5519)</option>
+</select>
+<div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-space-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">expand_more</span>
+</div>
+</div>
+<div class="flex items-center justify-between mt-space-xs font-label-sm text-label-sm text-on-surface-variant">
+<span>LEDGER: Liabilities:CreditCards:Axis</span>
+<span class="text-primary font-mono tabular-nums">AUTO-LINKED</span>
+</div>
+</div>
+<!-- Statement Period Tag Filter Pills -->
+<div>
+<label class="block font-label-caps text-label-caps text-on-surface-variant uppercase mb-space-xs">Statement Period Preset</label>
+<div class="flex flex-wrap gap-space-xs" id="periodPills">
+<button class="period-pill px-space-sm py-1 rounded-DEFAULT bg-primary text-on-primary font-label-sm text-label-sm uppercase transition-colors" type="button">
+                Monthly Statement (Oct 2024)
+              </button>
+<button class="period-pill px-space-sm py-1 rounded-DEFAULT bg-surface-container-high text-on-surface-variant hover:text-primary font-label-sm text-label-sm uppercase transition-colors" type="button">
+                Credit Card Cycle (20 Sep - 19 Oct)
+              </button>
+<button class="period-pill px-space-sm py-1 rounded-DEFAULT bg-surface-container-high text-on-surface-variant hover:text-primary font-label-sm text-label-sm uppercase transition-colors" type="button">
+                Annual Tax Statement (FY 2024-25)
+              </button>
+</div>
+</div>
+<!-- Parsing Options -->
+<div class="pt-space-xs space-y-space-xs">
+<label class="flex items-center gap-space-sm cursor-pointer group">
+<input checked="" class="w-4 h-4 rounded-DEFAULT bg-surface-container-high text-primary accent-primary cursor-pointer" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface group-hover:text-primary transition-colors">Auto-decrypt protected PDFs via Vault Secret Store</span>
+</label>
+<label class="flex items-center gap-space-sm cursor-pointer group">
+<input checked="" class="w-4 h-4 rounded-DEFAULT bg-surface-container-high text-primary accent-primary cursor-pointer" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface group-hover:text-primary transition-colors">Apply heuristic narration normalizer (UPI / POS / ACH)</span>
+</label>
+</div>
+</div>
+</div>
+<!-- Security / Parser Status Micro-Note -->
+<div class="mt-space-lg pt-space-md bg-surface-container px-space-md py-space-sm rounded-DEFAULT flex items-center justify-between text-on-surface-variant">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px] text-primary">lock_clock</span>
+<span class="font-label-sm text-label-sm">Local Memory Only - Zero Cloud Ingestion</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary">v8.4.1</span>
+</div>
+</div>
+<!-- Right Upload Dropzone (7 cols) -->
+<div class="xl:col-span-7 bg-surface-container-low p-space-lg rounded-DEFAULT flex flex-col justify-between shadow-md relative overflow-hidden group">
+<!-- Minimalist Drag & Drop Region -->
+<div class="relative w-full h-full min-h-[220px] rounded-DEFAULT bg-surface-container-lowest/60 hover:bg-surface-container-lowest transition-colors flex flex-col items-center justify-center p-space-xl text-center cursor-pointer" id="dropzone">
+<input accept=".pdf,.csv,.xlsx,.qif,.ofx" class="absolute inset-0 opacity-0 cursor-pointer" id="fileUpload" multiple="" type="file"/>
+<div class="w-12 h-12 rounded-DEFAULT bg-surface-container-high flex items-center justify-center mb-space-md text-primary transition-transform duration-300 group-hover:-translate-y-1">
+<span class="material-symbols-outlined text-[28px]">file_upload</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-space-xs">Upload Statement File</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-md mb-space-md">
+          Drop bank e-statement or password-protected PDF. Automatic password decryption available via master vault key.
+        </p>
+<!-- Supported Formats Badge Matrix -->
+<div class="flex flex-wrap items-center justify-center gap-space-xs">
+<span class="font-label-sm text-label-sm px-space-xs py-0.5 bg-surface-container-high text-on-surface-variant rounded-DEFAULT">PDF (E-STATEMENT)</span>
+<span class="font-label-sm text-label-sm px-space-xs py-0.5 bg-surface-container-high text-on-surface-variant rounded-DEFAULT">CSV</span>
+<span class="font-label-sm text-label-sm px-space-xs py-0.5 bg-surface-container-high text-on-surface-variant rounded-DEFAULT">XLSX</span>
+<span class="font-label-sm text-label-sm px-space-xs py-0.5 bg-surface-container-high text-on-surface-variant rounded-DEFAULT">QIF</span>
+<span class="font-label-sm text-label-sm px-space-xs py-0.5 bg-surface-container-high text-on-surface-variant rounded-DEFAULT">OFX</span>
+</div>
+</div>
+<!-- File Queue Snapshot Strip -->
+<div class="mt-space-md pt-space-xs flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm font-label-sm text-label-sm text-on-surface-variant">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[16px] text-primary">description</span>
+<span class="text-primary truncate">Axis_Magnus_Oct2024_Stmt.pdf</span>
+<span class="text-on-surface-variant tabular-nums">(482 KB)</span>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="text-primary tabular-nums">PARSED IN 142ms</span>
+<button class="text-on-surface-variant hover:text-primary transition-colors underline" type="button">Clear &amp; Re-upload</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Pre-Import Staging Review Section -->
+<section class="w-full flex flex-col gap-space-md">
+<!-- Explanatory Badge Banner -->
+<div class="bg-surface-container-high px-space-lg py-space-sm rounded-DEFAULT flex flex-col md:flex-row md:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">info</span>
+<span class="font-body-sm text-body-sm text-on-surface">
+          Review and verify parsed transactions before posting to the Double-Entry Ledger. Unchecked rows will be ignored and discarded upon batch exit.
+        </span>
+</div>
+<div class="flex items-center gap-space-xs font-label-caps text-label-caps text-on-surface-variant self-end md:self-auto">
+<span>ACCOUNT EQUILIBRIUM:</span>
+<span class="text-primary">DEBITS == CREDITS</span>
+</div>
+</div>
+<!-- Batch Action Toolbar -->
+<div class="bg-surface-container-low p-space-md rounded-DEFAULT flex flex-col xl:flex-row xl:items-center justify-between gap-space-md shadow-md">
+<!-- Left Selection Controls -->
+<div class="flex flex-wrap items-center gap-space-sm">
+<button class="flex items-center gap-space-xs px-space-sm py-1.5 rounded-DEFAULT bg-surface-container-high text-primary hover:bg-surface-container-highest transition-colors font-label-caps text-label-caps" id="toggleSelectAllBtn" type="button">
+<span class="material-symbols-outlined text-[16px]">select_all</span>
+<span id="selectAllLabel">SELECT ALL (18)</span>
+</button>
+<button class="flex items-center gap-space-xs px-space-sm py-1.5 rounded-DEFAULT bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors font-label-caps text-label-caps" type="button">
+<span class="material-symbols-outlined text-[16px]">tune</span>
+<span>BULK CATEGORIZE</span>
+</button>
+<button class="flex items-center gap-space-xs px-space-sm py-1.5 rounded-DEFAULT bg-surface-container-high text-primary hover:bg-surface-container-highest transition-colors font-label-caps text-label-caps" id="resolveDupesBtn" type="button">
+<span class="material-symbols-outlined text-[16px]">content_copy</span>
+<span>RESOLVE 2 DUPLICATES</span>
+</button>
+<button class="flex items-center gap-space-xs px-space-sm py-1.5 rounded-DEFAULT bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors font-label-caps text-label-caps" type="button">
+<span class="material-symbols-outlined text-[16px]">close</span>
+<span>REJECT SELECTED</span>
+</button>
+</div>
+<!-- Right Bulk Approval Trigger -->
+<div class="flex items-center gap-space-md self-end xl:self-auto">
+<div class="text-right hidden sm:block">
+<div class="font-label-sm text-label-sm text-on-surface-variant uppercase">Ready for Commit</div>
+<div class="font-financial-row text-financial-row font-semibold text-primary tabular-nums">16 Txns / ₹ 1,94,220</div>
+</div>
+<button class="flex items-center gap-space-sm bg-primary text-on-primary px-space-lg py-2.5 rounded-DEFAULT font-label-caps text-label-caps hover:bg-secondary transition-colors shadow-lg" id="approveCommitBtn" type="button">
+<span class="material-symbols-outlined text-[18px]">send_and_archive</span>
+<span>APPROVE &amp; POST 16 TRANSACTIONS (₹1,94,220)</span>
+</button>
+</div>
+</div>
+<!-- Review Ledger Data Table -->
+<div class="w-full overflow-x-auto bg-surface-container-lowest rounded-DEFAULT shadow-md">
+<table class="w-full text-left border-collapse min-w-[1100px]">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant font-label-caps text-label-caps select-none">
+<th class="py-space-sm px-space-md w-12 text-center">
+<input checked="" class="w-4 h-4 rounded-DEFAULT bg-surface-container-high accent-primary cursor-pointer" id="masterCheckbox" type="checkbox"/>
+</th>
+<th class="py-space-sm px-space-md w-28">PARSED DATE</th>
+<th class="py-space-sm px-space-md w-64">BANK RAW NARRATION</th>
+<th class="py-space-sm px-space-md w-48">CLEANED MERCHANT</th>
+<th class="py-space-sm px-space-md w-48">DEBIT ACCOUNT</th>
+<th class="py-space-sm px-space-md w-48">CREDIT ACCOUNT</th>
+<th class="py-space-sm px-space-md text-right w-40">AMOUNT (INR)</th>
+<th class="py-space-sm px-space-md text-center w-40">CONFIDENCE / STATUS</th>
+<th class="py-space-sm px-space-md text-center w-20">ACTIONS</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-low font-body-sm text-body-sm text-on-surface">
+<!-- Row 1: Swiggy UPI -->
+<tr class="hover:bg-surface-container-high/60 transition-colors group">
+<td class="py-space-md px-space-md text-center">
+<input checked="" class="row-selector w-4 h-4 rounded-DEFAULT bg-surface-container-high accent-primary cursor-pointer" type="checkbox"/>
+</td>
+<td class="py-space-md px-space-md font-mono text-on-surface-variant tabular-nums whitespace-nowrap">
+              2024-10-18
+            </td>
+<td class="py-space-md px-space-md font-mono text-on-surface-variant text-[12px] truncate max-w-[240px]" title="UPI/43190823901/SWIGGY-BANGALORE/AXIS">
+              UPI/43190823901/SWIGGY-BANGALORE/AXIS
+            </td>
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-xs font-semibold text-primary">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">restaurant</span>
+<span>Swiggy</span>
+</div>
+</td>
+<td class="py-space-md px-space-md font-mono text-[12px] text-on-surface-variant">
+              Expenses:Dining:Delivery
+            </td>
+<td class="py-space-md px-space-md font-mono text-[12px] text-on-surface-variant">
+              Assets:Bank:AxisSavings
+            </td>
+<td class="py-space-md px-space-md text-right font-financial-row text-financial-row text-primary tabular-nums">
+<span>₹ 840.00</span>
+<span class="ml-1 px-1 py-0.2 bg-surface-container text-on-surface-variant font-label-sm text-[9px] rounded-DEFAULT">DR</span>
+</td>
+<td class="py-space-md px-space-md text-center">
+<div class="inline-flex items-center gap-1 px-space-xs py-0.5 bg-surface-container-high text-primary font-label-sm text-label-sm rounded-DEFAULT">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span>99% MATCH</span>
+</div>
+</td>
+<td class="py-space-md px-space-md text-center">
+<button class="p-1 text-on-surface-variant hover:text-primary transition-colors" title="Edit Parsed Entry" type="button">
+<span class="material-symbols-outlined text-[18px]">edit_note</span>
+</button>
+</td>
+</tr>
+<!-- Row 2: BLR Airport Duty Free -->
+<tr class="hover:bg-surface-container-high/60 transition-colors group">
+<td class="py-space-md px-space-md text-center">
+<input checked="" class="row-selector w-4 h-4 rounded-DEFAULT bg-surface-container-high accent-primary cursor-pointer" type="checkbox"/>
+</td>
+<td class="py-space-md px-space-md font-mono text-on-surface-variant tabular-nums whitespace-nowrap">
+              2024-10-17
+            </td>
+<td class="py-space-md px-space-md font-mono text-on-surface-variant text-[12px] truncate max-w-[240px]" title="POS 48921092 BLR AIRPORT DUTY FREE">
+              POS 48921092 BLR AIRPORT DUTY FREE
+            </td>
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-xs font-semibold text-primary">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">flight_takeoff</span>
+<span>Bengaluru Duty Free</span>
+</div>
+</td>
+<td class="py-space-md px-space-md font-mono text-[12px] text-on-surface-variant">
+              Expenses:Travel:DutyFree
+            </td>
+<td class="py-space-md px-space-md font-mono text-[12px] text-on-surface-variant">
+              Liabilities:CC:AxisMagnus
+            </td>
+<td class="py-space-md px-space-md text-right font-financial-row text-financial-row text-primary tabular-nums">
+<span>₹ 6,450.00</span>
+<span class="ml-1 px-1 py-0.2 bg-surface-container text-on-surface-variant font-label-sm text-[9px] rounded-DEFAULT">DR</span>
+</td>
+<td class="py-space-md px-space-md text-center">
+<div class="inline-flex items-center gap-1 px-space-xs py-0.5 bg-surface-container-high text-primary font-label-sm text-label-sm rounded-DEFAULT">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span>96% MATCH</span>
+</div>
+</td>
+<td class="py-space-md px-space-md text-center">
+<button class="p-1 text-on-surface-variant hover:text-primary transition-colors" title="Edit Parsed Entry" type="button">
+<span class="material-symbols-outlined text-[18px]">edit_note</span>
+</button>
+</td>
+</tr>
+<!-- Row 3: LIC HFL EMI (Recurring split rule) -->
+<tr class="hover:bg-surface-container-high/60 transition-colors group bg-surface-container-low/20">
+<td class="py-space-md px-space-md text-center">
+<input checked="" class="row-selector w-4 h-4 rounded-DEFAULT bg-surface-container-high accent-primary cursor-pointer" type="checkbox"/>
+</td>
+<td class="py-space-md px-space-md font-mono text-on-surface-variant tabular-nums whitespace-nowrap">
+              2024-10-15
+            </td>
+<td class="py-space-md px-space-md font-mono text-on-surface-variant text-[12px] truncate max-w-[240px]" title="ACH DR LIC HOUSING FIN">
+              ACH DR LIC HOUSING FIN
+            </td>
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-xs font-semibold text-primary">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">home</span>
+<span>LIC HFL EMI</span>
+</div>
+</td>
+<td class="py-space-md px-space-md font-mono text-[12px] text-primary">
+<span class="px-space-xs py-0.5 bg-surface-container-high rounded-DEFAULT text-[11px]">[SPLIT: PRINCIPAL + INT]</span>
+</td>
+<td class="py-space-md px-space-md font-mono text-[12px] text-on-surface-variant">
+              Assets:Bank:ICICIWealth
+            </td>
+<td class="py-space-md px-space-md text-right font-financial-row text-financial-row text-primary tabular-nums">
+<span>₹ 54,200.00</span>
+<span class="ml-1 px-1 py-0.2 bg-surface-container text-on-surface-variant font-label-sm text-[9px] rounded-DEFAULT">DR</span>
+</td>
+<td class="py-space-md px-space-md text-center">
+<div class="inline-flex items-center gap-1 px-space-xs py-0.5 bg-surface-container-high text-primary font-label-sm text-label-sm rounded-DEFAULT">
+<span class="material-symbols-outlined text-[14px]">sync</span>
+<span>RECURRING RULE</span>
+</div>
+</td>
+<td class="py-space-md px-space-md text-center">
+<button class="p-1 text-on-surface-variant hover:text-primary transition-colors" title="Edit Split Breakdown" type="button">
+<span class="material-symbols-outlined text-[18px]">call_split</span>
+</button>
+</td>
+</tr>
+<!-- Row 4: Duplicate Flagged Item (Amazon BLR) -->
+<tr class="bg-surface-container-high/40 transition-colors group">
+<td class="py-space-md px-space-md text-center">
+<input class="row-selector w-4 h-4 rounded-DEFAULT bg-surface-container-high accent-primary cursor-pointer" type="checkbox"/>
+</td>
+<td class="py-space-md px-space-md font-mono text-on-surface-variant tabular-nums whitespace-nowrap">
+              2024-10-14
+            </td>
+<td class="py-space-md px-space-md font-mono text-on-surface-variant text-[12px] truncate max-w-[240px]" title="AMZN MKTP BLR 4039">
+              AMZN MKTP BLR 4039
+            </td>
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-xs font-semibold text-primary">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">shopping_bag</span>
+<span>Amazon Retail</span>
+</div>
+</td>
+<td class="py-space-md px-space-md font-mono text-[12px] text-on-surface-variant">
+              Expenses:Shopping:Online
+            </td>
+<td class="py-space-md px-space-md font-mono text-[12px] text-on-surface-variant">
+              Liabilities:CC:AxisMagnus
+            </td>
+<td class="py-space-md px-space-md text-right font-financial-row text-financial-row text-primary tabular-nums">
+<span>₹ 1,799.00</span>
+<span class="ml-1 px-1 py-0.2 bg-surface-container text-on-surface-variant font-label-sm text-[9px] rounded-DEFAULT">DR</span>
+</td>
+<td class="py-space-md px-space-md text-center">
+<!-- Warning Flag Badge -->
+<div class="inline-flex items-center gap-1 px-space-xs py-0.5 bg-surface-container text-primary font-label-sm text-label-sm rounded-DEFAULT">
+<span class="material-symbols-outlined text-[14px]">warning</span>
+<span>POTENTIAL DUPLICATE</span>
+</div>
+</td>
+<td class="py-space-md px-space-md text-center">
+<div class="flex items-center justify-center gap-1">
+<button class="px-1.5 py-0.5 bg-primary text-on-primary font-label-sm text-label-sm rounded-DEFAULT hover:bg-secondary transition-colors" title="Merge with Entry #4029" type="button">
+                  MERGE
+                </button>
+</div>
+</td>
+</tr>
+<!-- Row 4-Sub Detail: Duplicate Alert Banner Sub-row -->
+<tr class="bg-surface-container-high/20 text-on-surface-variant font-label-sm text-label-sm">
+<td></td>
+<td class="py-1 px-space-md" colspan="8">
+<div class="flex items-center justify-between text-on-surface-variant">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[14px]">history</span>
+<span>Matches Entry #4029 posted 2 hrs ago via Axis Bank SMS Webhook (₹1,799.00).</span>
+</div>
+<div class="flex items-center gap-space-md">
+<button class="underline hover:text-primary transition-colors" type="button">Keep As Separate Transaction</button>
+<button class="underline hover:text-primary transition-colors" type="button">Discard This Row</button>
+</div>
+</div>
+</td>
+</tr>
+<!-- Row 5: Salary / NEFT Inflow -->
+<tr class="hover:bg-surface-container-high/60 transition-colors group">
+<td class="py-space-md px-space-md text-center">
+<input checked="" class="row-selector w-4 h-4 rounded-DEFAULT bg-surface-container-high accent-primary cursor-pointer" type="checkbox"/>
+</td>
+<td class="py-space-md px-space-md font-mono text-on-surface-variant tabular-nums whitespace-nowrap">
+              2024-10-01
+            </td>
+<td class="py-space-md px-space-md font-mono text-on-surface-variant text-[12px] truncate max-w-[240px]" title="NEFT CR TATA CONSULTANCY SERV">
+              NEFT CR TATA CONSULTANCY SERV
+            </td>
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-xs font-semibold text-primary">
+<span class="material-symbols-outlined text-[16px] text-primary">work</span>
+<span>Salary / Direct Inflow</span>
+</div>
+</td>
+<td class="py-space-md px-space-md font-mono text-[12px] text-on-surface-variant">
+              Assets:Bank:AxisSavings
+            </td>
+<td class="py-space-md px-space-md font-mono text-[12px] text-on-surface-variant">
+              Income:Salary:Primary
+            </td>
+<td class="py-space-md px-space-md text-right font-financial-row text-financial-row text-primary tabular-nums">
+<span>₹ 3,85,000.00</span>
+<span class="ml-1 px-1 py-0.2 bg-primary text-on-primary font-label-sm text-[9px] rounded-DEFAULT">CR</span>
+</td>
+<td class="py-space-md px-space-md text-center">
+<div class="inline-flex items-center gap-1 px-space-xs py-0.5 bg-surface-container-high text-primary font-label-sm text-label-sm rounded-DEFAULT">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span>100% MATCH</span>
+</div>
+</td>
+<td class="py-space-md px-space-md text-center">
+<button class="p-1 text-on-surface-variant hover:text-primary transition-colors" title="Edit Parsed Entry" type="button">
+<span class="material-symbols-outlined text-[18px]">edit_note</span>
+</button>
+</td>
+</tr>
+<!-- Row 6: Zerodha Demat Fund Transfer -->
+<tr class="hover:bg-surface-container-high/60 transition-colors group">
+<td class="py-space-md px-space-md text-center">
+<input checked="" class="row-selector w-4 h-4 rounded-DEFAULT bg-surface-container-high accent-primary cursor-pointer" type="checkbox"/>
+</td>
+<td class="py-space-md px-space-md font-mono text-on-surface-variant tabular-nums whitespace-nowrap">
+              2024-10-04
+            </td>
+<td class="py-space-md px-space-md font-mono text-on-surface-variant text-[12px] truncate max-w-[240px]" title="EFT DR TO ZERODHA BROKING LTD">
+              EFT DR TO ZERODHA BROKING LTD
+            </td>
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-xs font-semibold text-primary">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">trending_up</span>
+<span>Zerodha Broking</span>
+</div>
+</td>
+<td class="py-space-md px-space-md font-mono text-[12px] text-on-surface-variant">
+              Assets:Investments:Trading
+            </td>
+<td class="py-space-md px-space-md font-mono text-[12px] text-on-surface-variant">
+              Assets:Bank:ICICIWealth
+            </td>
+<td class="py-space-md px-space-md text-right font-financial-row text-financial-row text-primary tabular-nums">
+<span>₹ 1,00,000.00</span>
+<span class="ml-1 px-1 py-0.2 bg-surface-container text-on-surface-variant font-label-sm text-[9px] rounded-DEFAULT">DR</span>
+</td>
+<td class="py-space-md px-space-md text-center">
+<div class="inline-flex items-center gap-1 px-space-xs py-0.5 bg-surface-container-high text-primary font-label-sm text-label-sm rounded-DEFAULT">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span>98% MATCH</span>
+</div>
+</td>
+<td class="py-space-md px-space-md text-center">
+<button class="p-1 text-on-surface-variant hover:text-primary transition-colors" title="Edit Parsed Entry" type="button">
+<span class="material-symbols-outlined text-[18px]">edit_note</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Table Footer Meta Bar -->
+<div class="bg-surface-container-low px-space-lg py-space-md rounded-DEFAULT flex flex-col md:flex-row md:items-center justify-between gap-space-md shadow-sm">
+<div class="flex items-center gap-space-lg font-label-sm text-label-sm text-on-surface-variant">
+<span>SHOWING 6 OF 18 PARSED TRANSACTIONS</span>
+<span>•</span>
+<span>2 DUPLICATES FLAGGED</span>
+<span>•</span>
+<span>0 UNPARSEABLE ERRORS</span>
+</div>
+<div class="flex items-center gap-space-sm font-label-caps text-label-caps">
+<button class="px-space-md py-1 bg-surface-container-high text-on-surface-variant rounded-DEFAULT hover:text-primary transition-colors" type="button">
+          PREVIOUS 10
+        </button>
+<button class="px-space-md py-1 bg-surface-container-high text-primary rounded-DEFAULT hover:bg-surface-container-highest transition-colors" type="button">
+          NEXT 10
+        </button>
+</div>
+</div>
+</section>
+<!-- Validation Status Toast (Sticky Floating Monolithic Dock) -->
+<aside class="fixed bottom-6 right-8 z-30 max-w-md w-full bg-surface-container-high p-space-md rounded-DEFAULT shadow-2xl transition-all duration-300 transform translate-y-0" id="validationDock">
+<div class="flex items-start justify-between gap-space-sm mb-space-xs">
+<div class="flex items-center gap-space-xs font-label-caps text-label-caps text-primary">
+<span class="material-symbols-outlined text-[18px] text-primary">check_circle</span>
+<span>PRE-FLIGHT VALIDATION PASSED</span>
+</div>
+<button class="text-on-surface-variant hover:text-primary transition-colors" id="dismissDockBtn" type="button">
+<span class="material-symbols-outlined text-[16px]">close</span>
+</button>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-sm">
+      16 Transactions successfully validated. Total debits match total credits across chart of accounts with zero orphan splits.
+    </p>
+<div class="flex items-center justify-between pt-space-xs font-label-sm text-label-sm text-on-surface-variant">
+<div class="flex items-center gap-space-xs">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span class="text-primary font-mono tabular-nums">NET: ₹ 0.00 DIFFERENCE</span>
+</div>
+<button class="text-primary underline font-medium hover:text-secondary transition-colors" id="quickPostTrigger" type="button">
+        Commit Immediately
+      </button>
+</div>
+</aside>
+<!-- Duplicate Resolution Modal (Hidden by Default) -->
+<div class="fixed inset-0 z-50 bg-background/80 backdrop-blur-sm flex items-center justify-center p-space-md hidden" id="duplicateModal">
+<div class="bg-surface-container-low max-w-2xl w-full p-space-xl rounded-DEFAULT shadow-2xl relative">
+<div class="flex items-center justify-between pb-space-md mb-space-md">
+<div>
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">COLLISION ENGINE</span>
+<h2 class="font-headline-md text-headline-md text-primary tracking-tight">Resolve Duplicate Candidates</h2>
+</div>
+<button class="text-on-surface-variant hover:text-primary transition-colors" id="closeDupeModal" type="button">
+<span class="material-symbols-outlined text-[24px]">close</span>
+</button>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-lg">
+        The statement ingestion parser detected 2 transactions that closely match existing ledger entries recorded in the last 72 hours.
+      </p>
+<!-- Collision Pair Item -->
+<div class="bg-surface-container p-space-md rounded-DEFAULT space-y-space-md mb-space-lg">
+<div class="flex items-center justify-between font-label-caps text-label-caps text-on-surface-variant">
+<span>PARSED FROM STATEMENT</span>
+<span class="text-primary">OCT 14, 2024</span>
+</div>
+<div class="flex items-center justify-between">
+<div>
+<div class="font-body-md text-body-md font-semibold text-primary">Amazon Retail (AMZN MKTP BLR 4039)</div>
+<div class="font-mono text-[12px] text-on-surface-variant">Axis Bank Magnus Credit Card (...1092)</div>
+</div>
+<div class="font-financial-row text-financial-row font-semibold text-primary tabular-nums">
+            ₹ 1,799.00
+          </div>
+</div>
+<div class="py-space-xs text-center font-label-caps text-[10px] text-on-surface-variant uppercase">
+          --- CONFLICTS WITH EXISTING ENTRY #4029 ---
+        </div>
+<div class="bg-surface-container-high p-space-sm rounded-DEFAULT flex items-center justify-between">
+<div>
+<div class="font-body-sm text-body-sm text-primary">Webhook SMS Import: Amazon India</div>
+<div class="font-mono text-[11px] text-on-surface-variant">Recorded 2 hours ago • Cleared</div>
+</div>
+<div class="font-financial-row text-body-sm text-primary tabular-nums">₹ 1,799.00</div>
+</div>
+</div>
+<!-- Action Footer -->
+<div class="flex flex-col sm:flex-row items-center justify-end gap-space-sm pt-space-xs">
+<button class="w-full sm:w-auto px-space-md py-2 bg-surface-container-high text-on-surface font-label-caps text-label-caps rounded-DEFAULT hover:text-primary transition-colors" id="keepBothBtn" type="button">
+          KEEP AS TWO SEPARATE ENTRIES
+        </button>
+<button class="w-full sm:w-auto px-space-lg py-2 bg-primary text-on-primary font-label-caps text-label-caps rounded-DEFAULT hover:bg-secondary transition-colors" id="confirmMergeBtn" type="button">
+          MERGE &amp; ATTACH VOUCHER
+        </button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Interactive UI Bindings
+  document.addEventListener('DOMContentLoaded', () => {
+    const masterCheckbox = document.getElementById('masterCheckbox');
+    const rowCheckboxes = document.querySelectorAll('.row-selector');
+    const toggleSelectAllBtn = document.getElementById('toggleSelectAllBtn');
+    const selectAllLabel = document.getElementById('selectAllLabel');
+    const approveCommitBtn = document.getElementById('approveCommitBtn');
+    const resolveDupesBtn = document.getElementById('resolveDupesBtn');
+    const duplicateModal = document.getElementById('duplicateModal');
+    const closeDupeModal = document.getElementById('closeDupeModal');
+    const confirmMergeBtn = document.getElementById('confirmMergeBtn');
+    const keepBothBtn = document.getElementById('keepBothBtn');
+    const dismissDockBtn = document.getElementById('dismissDockBtn');
+    const validationDock = document.getElementById('validationDock');
+    const quickPostTrigger = document.getElementById('quickPostTrigger');
+    const periodPills = document.querySelectorAll('.period-pill');
+
+    // Toggle All Checkboxes
+    function updateMasterState() {
+      const checkedCount = Array.from(rowCheckboxes).filter(cb => cb.checked).length;
+      if (masterCheckbox) {
+        masterCheckbox.checked = checkedCount === rowCheckboxes.length;
+        masterCheckbox.indeterminate = checkedCount > 0 && checkedCount < rowCheckboxes.length;
+      }
+      if (selectAllLabel) {
+        selectAllLabel.textContent = `SELECT ALL (${checkedCount})`;
+      }
+    }
+
+    if (masterCheckbox) {
+      masterCheckbox.addEventListener('change', () => {
+        rowCheckboxes.forEach(cb => { cb.checked = masterCheckbox.checked; });
+        updateMasterState();
+      });
+    }
+
+    if (toggleSelectAllBtn) {
+      toggleSelectAllBtn.addEventListener('click', () => {
+        const anyUnchecked = Array.from(rowCheckboxes).some(cb => !cb.checked);
+        rowCheckboxes.forEach(cb => { cb.checked = anyUnchecked; });
+        updateMasterState();
+      });
+    }
+
+    rowCheckboxes.forEach(cb => {
+      cb.addEventListener('change', updateMasterState);
+    });
+
+    // Preset Pill Selector
+    periodPills.forEach(pill => {
+      pill.addEventListener('click', () => {
+        periodPills.forEach(p => {
+          p.classList.remove('bg-primary', 'text-on-primary');
+          p.classList.add('bg-surface-container-high', 'text-on-surface-variant');
+        });
+        pill.classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+        pill.classList.add('bg-primary', 'text-on-primary');
+      });
+    });
+
+    // Duplicates Modal Controls
+    function openModal() {
+      if (duplicateModal) duplicateModal.classList.remove('hidden');
+    }
+    function closeModal() {
+      if (duplicateModal) duplicateModal.classList.add('hidden');
+    }
+
+    if (resolveDupesBtn) resolveDupesBtn.addEventListener('click', openModal);
+    if (closeDupeModal) closeDupeModal.addEventListener('click', closeModal);
+    if (confirmMergeBtn) confirmMergeBtn.addEventListener('click', closeModal);
+    if (keepBothBtn) keepBothBtn.addEventListener('click', closeModal);
+
+    // Floating Validation Toast Dismissal
+    if (dismissDockBtn && validationDock) {
+      dismissDockBtn.addEventListener('click', () => {
+        validationDock.style.opacity = '0';
+        validationDock.style.transform = 'translateY(20px)';
+        setTimeout(() => validationDock.classList.add('hidden'), 300);
+      });
+    }
+
+    // Commit Action Mock
+    function triggerPostCommit() {
+      if (approveCommitBtn) {
+        approveCommitBtn.disabled = true;
+        approveCommitBtn.innerHTML = `
+          <span class="material-symbols-outlined text-[18px] animate-spin">refresh</span>
+          <span>POSTING TO JOURNAL...</span>
+        `;
+        setTimeout(() => {
+          approveCommitBtn.innerHTML = `
+            <span class="material-symbols-outlined text-[18px]">done</span>
+            <span>POSTED 16 TXNS TO DOUBLE-ENTRY LEDGER</span>
+          `;
+          approveCommitBtn.classList.remove('bg-primary', 'text-on-primary');
+          approveCommitBtn.classList.add('bg-surface-container-high', 'text-primary');
+        }, 800);
+      }
+    }
+
+    if (approveCommitBtn) approveCommitBtn.addEventListener('click', triggerPostCommit);
+    if (quickPostTrigger) quickPostTrigger.addEventListener('click', triggerPostCommit);
+  });
+</script></main></div></body></html>

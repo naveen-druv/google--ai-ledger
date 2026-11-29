@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      "colors": {
+        "surface-dim": "#131313",
+        "primary-fixed-dim": "#c6c6c7",
+        "on-tertiary-fixed": "#1b1c1c",
+        "surface-variant": "#353534",
+        "on-primary-fixed": "#1a1c1c",
+        "primary": "#ffffff",
+        "surface-tint": "#c6c6c7",
+        "surface-container-lowest": "#0e0e0e",
+        "inverse-surface": "#e5e2e1",
+        "tertiary-fixed": "#e4e2e1",
+        "surface-container-high": "#2a2a2a",
+        "tertiary": "#ffffff",
+        "on-primary": "#2f3131",
+        "on-error-container": "#ffdad6",
+        "on-tertiary": "#303030",
+        "on-secondary-fixed-variant": "#464747",
+        "on-primary-fixed-variant": "#454747",
+        "on-surface-variant": "#c4c7c8",
+        "secondary-container": "#464747",
+        "outline-variant": "#444748",
+        "error": "#ffb4ab",
+        "on-tertiary-container": "#656464",
+        "tertiary-container": "#e4e2e1",
+        "on-surface": "#e5e2e1",
+        "on-background": "#e5e2e1",
+        "inverse-primary": "#5d5f5f",
+        "secondary-fixed": "#e3e2e2",
+        "surface-container-low": "#1c1b1b",
+        "error-container": "#93000a",
+        "surface": "#131313",
+        "outline": "#8e9192",
+        "surface-container-highest": "#353534",
+        "surface-container": "#201f1f",
+        "secondary": "#c7c6c6",
+        "background": "#131313",
+        "on-secondary-container": "#b5b5b5",
+        "inverse-on-surface": "#313030",
+        "tertiary-fixed-dim": "#c8c6c6",
+        "on-error": "#690005",
+        "on-secondary": "#2f3031",
+        "on-secondary-fixed": "#1b1c1c",
+        "on-tertiary-fixed-variant": "#474747",
+        "surface-bright": "#3a3939",
+        "on-primary-container": "#636565",
+        "primary-fixed": "#e2e2e2",
+        "primary-container": "#e2e2e2",
+        "secondary-fixed-dim": "#c7c6c6"
+      },
+      "borderRadius": {
+        "DEFAULT": "0.125rem",
+        "lg": "0.25rem",
+        "xl": "0.5rem",
+        "full": "0.75rem"
+      },
+      "spacing": {
+        "space-md": "1rem",
+        "space-lg": "1.5rem",
+        "space-sm": "0.5rem",
+        "margin-mobile": "1.25rem",
+        "gutter-mobile": "1rem",
+        "space-xl": "2.5rem",
+        "margin": "3rem",
+        "gutter": "1.5rem",
+        "space-xs": "0.25rem"
+      },
+      "fontFamily": {
+        "headline-sm": [
+          "Space Grotesk"
+        ],
+        "display-hero": [
+          "Space Grotesk"
+        ],
+        "body-sm": [
+          "Geist"
+        ],
+        "label-caps": [
+          "JetBrains Mono"
+        ],
+        "financial-display-mobile": [
+          "JetBrains Mono"
+        ],
+        "headline-lg-mobile": [
+          "Space Grotesk"
+        ],
+        "headline-md": [
+          "Space Grotesk"
+        ],
+        "label-sm": [
+          "JetBrains Mono"
+        ],
+        "financial-display": [
+          "JetBrains Mono"
+        ],
+        "body-md": [
+          "Geist"
+        ],
+        "financial-row": [
+          "JetBrains Mono"
+        ],
+        "body-lg": [
+          "Geist"
+        ],
+        "headline-lg": [
+          "Space Grotesk"
+        ],
+        "display-hero-mobile": [
+          "Space Grotesk"
+        ]
+      },
+      "fontSize": {
+        "headline-sm": [
+          "20px",
+          {
+            "lineHeight": "28px",
+            "letterSpacing": "-0.01em",
+            "fontWeight": "500"
+          }
+        ],
+        "display-hero": [
+          "56px",
+          {
+            "lineHeight": "64px",
+            "letterSpacing": "-0.04em",
+            "fontWeight": "700"
+          }
+        ],
+        "body-sm": [
+          "13px",
+          {
+            "lineHeight": "18px",
+            "letterSpacing": "0em",
+            "fontWeight": "400"
+          }
+        ],
+        "label-caps": [
+          "11px",
+          {
+            "lineHeight": "16px",
+            "letterSpacing": "0.12em",
+            "fontWeight": "600"
+          }
+        ],
+        "financial-display-mobile": [
+          "24px",
+          {
+            "lineHeight": "32px",
+            "letterSpacing": "-0.02em",
+            "fontWeight": "600"
+          }
+        ],
+        "headline-lg-mobile": [
+          "28px",
+          {
+            "lineHeight": "36px",
+            "letterSpacing": "-0.02em",
+            "fontWeight": "600"
+          }
+        ],
+        "headline-md": [
+          "24px",
+          {
+            "lineHeight": "32px",
+            "letterSpacing": "-0.02em",
+            "fontWeight": "600"
+          }
+        ],
+        "label-sm": [
+          "10px",
+          {
+            "lineHeight": "14px",
+            "letterSpacing": "0.06em",
+            "fontWeight": "500"
+          }
+        ],
+        "financial-display": [
+          "32px",
+          {
+            "lineHeight": "40px",
+            "letterSpacing": "-0.02em",
+            "fontWeight": "600"
+          }
+        ],
+        "body-md": [
+          "15px",
+          {
+            "lineHeight": "22px",
+            "letterSpacing": "0em",
+            "fontWeight": "400"
+          }
+        ],
+        "financial-row": [
+          "14px",
+          {
+            "lineHeight": "20px",
+            "letterSpacing": "0em",
+            "fontWeight": "500"
+          }
+        ],
+        "body-lg": [
+          "18px",
+          {
+            "lineHeight": "28px",
+            "letterSpacing": "-0.01em",
+            "fontWeight": "400"
+          }
+        ],
+        "headline-lg": [
+          "36px",
+          {
+            "lineHeight": "44px",
+            "letterSpacing": "-0.03em",
+            "fontWeight": "600"
+          }
+        ],
+        "display-hero-mobile": [
+          "36px",
+          {
+            "lineHeight": "44px",
+            "letterSpacing": "-0.03em",
+            "fontWeight": "700"
+          }
+        ]
+      }
+    }
+  }
+};</script></head><body class="bg-background text-on-surface font-body-md text-body-md antialiased"><aside class="fixed left-0 top-0 h-screen w-72 bg-surface-container-lowest border-r border-outline-variant/30 z-50 flex flex-col justify-between transition-all duration-300"><div class="flex flex-col"><div class="h-16 px-space-lg flex items-center justify-between border-b border-outline-variant/30"><div class="flex items-center gap-space-sm"><img alt="Monolith Ledger Brandmark" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrD26UijCihWCWjpSrX1O4GycWSSYDq5wqsYFWOO9EeWJZnT1CAJAWeDOQiAIZT6SKxEspCuRM4HPFFi-bMry8pwj_Xd_ptD3NU2R5CJri0R_GLIs6uYGjuReshWoDzUfWXzjVDJWIGOQnnZ8BwVoPUnIw-0-LyWkju1F1LkaDgnkfGcyeztcosjP2Lec09SfPcm9rg5GfgjR-RMxdpjOkbA3QdHuQ1cVrQqMWYtDtavhA"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm uppercase tracking-widest text-primary">MONOLITH</span><span class="font-label-sm text-label-sm text-on-surface-variant tracking-widest">LEDGER / IN</span></div></div><span class="px-space-xs py-0.5 border border-outline-variant/50 font-label-sm text-label-sm text-on-surface-variant rounded-DEFAULT">PRO</span></div><div class="p-space-md border-b border-outline-variant/20 bg-surface-container-low/40"><div class="flex items-center justify-between text-on-surface-variant font-label-caps text-label-caps mb-space-xs"><span>PORTFOLIO VALUATION</span><button class="hover:text-primary transition-colors" type="button"><span class="material-symbols-outlined text-[16px]">visibility</span></button></div><div class="font-financial-row text-financial-row font-semibold text-primary tracking-tight tabular-nums flex items-baseline justify-between"><span>₹ 1,48,25,400</span><span class="font-label-sm text-label-sm text-on-surface-variant font-normal">+14.2% YTD</span></div></div><nav class="flex flex-col py-space-md gap-0.5" data-active-classes="bg-surface-container-high text-primary border-l-2 border-primary"><a class="flex items-center gap-space-md px-space-lg py-space-sm text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-sm text-body-sm" data-path="overview" href="#"><span class="material-symbols-outlined text-[20px]">grid_view</span><span>Overview</span></a><a class="flex items-center gap-space-md px-space-lg py-space-sm text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-sm text-body-sm" data-path="accounts-and-loans" href="#"><span class="material-symbols-outlined text-[20px]">account_balance</span><span>Accounts &amp; Loans</span></a><a aria-current="page" class="flex items-center gap-space-md px-space-lg py-space-sm transition-colors font-body-sm bg-surface-container-high text-primary border-l-2 border-primary" data-path="double-entry-ledger" href="#"><span class="material-symbols-outlined text-[20px]">receipt_long</span><span>Double-Entry Ledger</span></a><a class="flex items-center gap-space-md px-space-lg py-space-sm text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-sm text-body-sm" data-path="import-statements" href="#"><span class="material-symbols-outlined text-[20px]">file_download</span><span>Import Statements</span></a><a class="flex items-center gap-space-md px-space-lg py-space-sm text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-sm text-body-sm" data-path="categories-and-budgets" href="#"><span class="material-symbols-outlined text-[20px]">pie_chart</span><span>Categories &amp; Budgets</span></a><a class="flex items-center gap-space-md px-space-lg py-space-sm text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors font-body-sm text-body-sm" data-path="security-and-profile" href="#"><span class="material-symbols-outlined text-[20px]">verified_user</span><span>Security &amp; Profile</span></a></nav></div><div class="p-space-md border-t border-outline-variant/30 flex flex-col gap-space-md bg-surface-container-lowest"><div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm border border-outline-variant/30 px-space-sm py-1 rounded-DEFAULT bg-surface-container-low"><div class="flex items-center gap-space-xs"><span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span><span>SQLITE ENCRYPTED</span></div><span class="font-label-sm text-label-sm text-primary tabular-nums">1.4 GB</span></div><div class="flex items-center justify-between pt-space-xs"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-on-surface-variant text-[18px]">lock</span><span class="font-label-sm text-label-sm text-on-surface-variant">RESERVE: 100% IN</span></div><button class="text-on-surface-variant hover:text-primary transition-colors" title="Collapse Sidebar" type="button"><span class="material-symbols-outlined text-[20px]">keyboard_double_arrow_left</span></button></div></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-md border-b border-outline-variant/30 z-40 flex items-center justify-between px-space-xl"><div class="flex items-center gap-space-lg"><div class="flex items-center gap-space-sm text-on-surface-variant font-label-caps text-label-caps"><span class="material-symbols-outlined text-[16px] text-primary">security</span><span>VAULT ACTIVE</span><span class="text-outline-variant">•</span><span class="text-on-surface-variant">DEVICE: MACBOOK PRO (BENGALURU)</span></div></div><div class="flex items-center gap-space-md"><div class="hidden xl:flex items-center gap-space-xs border border-outline-variant/40 px-space-sm py-1 rounded-DEFAULT bg-surface-container-low"><span class="font-label-sm text-label-sm text-on-surface-variant">NET WORTH:</span><span class="font-financial-row text-financial-row font-medium text-primary tabular-nums">₹ 1,48,25,400</span><button class="ml-1 text-on-surface-variant hover:text-primary transition-colors" type="button"><span class="material-symbols-outlined text-[16px]">visibility</span></button></div><button class="flex items-center gap-space-xs bg-primary text-on-primary px-space-md py-1.5 rounded-DEFAULT font-label-caps text-label-caps hover:bg-secondary transition-colors" type="button"><span class="material-symbols-outlined text-[16px]">add</span><span>NEW TRANSACTION</span></button><div class="h-5 w-px bg-outline-variant/30"></div><button class="p-1.5 text-on-surface-variant hover:text-primary transition-colors" title="Toggle Theme" type="button"><span class="material-symbols-outlined text-[20px]">dark_mode</span></button><div class="flex items-center gap-space-sm pl-space-xs"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="hidden md:flex flex-col"><span class="font-label-caps text-label-caps text-primary leading-none">ARJUN RAO</span><span class="font-label-sm text-label-sm text-on-surface-variant">SOVEREIGN TIER</span></div></div></div></header><main class="relative pt-16 min-h-screen bg-background w-full px-gutter"><div class="flex flex-col w-full pb-space-xl">
+<!-- Dynamic System Status & Page Header Bar -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md py-space-lg">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-caps text-label-caps text-on-surface-variant tracking-widest uppercase">AUDIT RECORD // BOOK 01</span>
+<span class="w-1 h-1 rounded-full bg-surface-variant"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant tracking-wider">FY 2024-25 Q3</span>
+</div>
+<div class="flex items-center gap-space-md flex-wrap">
+<h1 class="font-headline-lg text-headline-lg text-primary tracking-tight">General Ledger &amp; Audit Trail</h1>
+<div class="flex items-center gap-space-xs px-space-sm py-1 bg-surface-container-high rounded-DEFAULT text-primary">
+<span class="material-symbols-outlined text-[15px] text-primary" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-caps text-label-caps tracking-wider">BALANCED: DR = CR ₹8,42,10,850.00</span>
+</div>
+</div>
+</div>
+<!-- Global Ledger Quick Actions -->
+<div class="flex items-center gap-space-sm flex-wrap">
+<button class="flex items-center gap-space-xs bg-surface-container-low hover:bg-surface-container text-on-surface px-space-md py-2 rounded-DEFAULT font-label-caps text-label-caps transition-colors shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px]">file_download</span>
+<span>EXPORT TALLY XML</span>
+</button>
+<button class="flex items-center gap-space-xs bg-surface-container-low hover:bg-surface-container text-on-surface px-space-md py-2 rounded-DEFAULT font-label-caps text-label-caps transition-colors shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px]">sync</span>
+<span>RECONCILE ALL</span>
+</button>
+<button class="flex items-center gap-space-xs bg-primary text-on-primary px-space-lg py-2 rounded-DEFAULT font-label-caps text-label-caps hover:bg-secondary transition-all shadow-md" onclick="document.getElementById('modal-post-journal').classList.remove('hidden')" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>POST JOURNAL ENTRY</span>
+</button>
+</div>
+</div>
+<!-- Multi-tiered Filtering Ledger Toolbar -->
+<div class="bg-surface-container-lowest p-space-md rounded-DEFAULT flex flex-col gap-space-md shadow-sm mb-space-lg">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-sm">
+<!-- Search Input -->
+<div class="md:col-span-4 bg-surface-container-low flex items-center px-space-md py-1.5 rounded-DEFAULT focus-within:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant text-[18px] mr-space-sm">search</span>
+<input class="w-full bg-transparent text-primary font-body-sm text-body-sm placeholder:text-on-surface-variant focus:outline-none" placeholder="Search narrative, reference, voucher hash..." type="text"/>
+<span class="font-label-sm text-label-sm text-on-surface-variant bg-surface-container-high px-1.5 py-0.5 rounded-DEFAULT">⌘K</span>
+</div>
+<!-- Date Range Selector -->
+<div class="md:col-span-3 bg-surface-container-low flex items-center justify-between px-space-md py-1.5 rounded-DEFAULT cursor-pointer hover:bg-surface-container transition-colors">
+<div class="flex items-center gap-space-xs min-w-0">
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">calendar_today</span>
+<span class="font-body-sm text-body-sm text-primary truncate">Current Month - Nov 2024</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[16px]">expand_more</span>
+</div>
+<!-- Account Filter Dropdown -->
+<div class="md:col-span-3 bg-surface-container-low flex items-center justify-between px-space-md py-1.5 rounded-DEFAULT cursor-pointer hover:bg-surface-container transition-colors">
+<div class="flex items-center gap-space-xs min-w-0">
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">account_balance_wallet</span>
+<span class="font-body-sm text-body-sm text-primary truncate">All Accounts (Axis / ICICI / LIC)</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[16px]">expand_more</span>
+</div>
+<!-- Category Tag Filter -->
+<div class="md:col-span-2 bg-surface-container-low flex items-center justify-between px-space-md py-1.5 rounded-DEFAULT cursor-pointer hover:bg-surface-container transition-colors">
+<div class="flex items-center gap-space-xs min-w-0">
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">label</span>
+<span class="font-body-sm text-body-sm text-primary truncate">Tag: Living, EMI...</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[16px]">expand_more</span>
+</div>
+</div>
+<!-- Transaction Segment Tabs -->
+<div class="flex items-center justify-between flex-wrap gap-space-sm pt-space-xs">
+<div class="flex items-center gap-1 bg-surface-container-low p-1 rounded-DEFAULT">
+<button class="px-space-md py-1 rounded-DEFAULT font-label-caps text-label-caps bg-surface-container-high text-primary" type="button">ALL TYPES (142)</button>
+<button class="px-space-md py-1 rounded-DEFAULT font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" type="button">EXPENSE</button>
+<button class="px-space-md py-1 rounded-DEFAULT font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" type="button">INCOME</button>
+<button class="px-space-md py-1 rounded-DEFAULT font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" type="button">TRANSFER</button>
+<button class="px-space-md py-1 rounded-DEFAULT font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors" type="button">LIABILITY PAYMENT</button>
+</div>
+<div class="flex items-center gap-space-md text-on-surface-variant font-label-sm text-label-sm">
+<span class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-primary"></span> 6 UNRECONCILED ITEMS</span>
+<span>•</span>
+<button class="text-primary hover:underline font-label-sm text-label-sm uppercase" type="button">Reset Filters</button>
+</div>
+</div>
+</div>
+<!-- Quick Transaction Entry Bar (Inline Fast Poster) -->
+<div class="bg-surface-container-low p-space-md rounded-DEFAULT shadow-md mb-space-lg">
+<div class="flex items-center justify-between pb-space-sm mb-space-sm">
+<div class="flex items-center gap-space-xs font-label-caps text-label-caps text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-primary">bolt</span>
+<span>INLINE FAST JOURNAL POSTER (SINGLE/DUAL LEG)</span>
+</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">
+        Press <span class="bg-surface-container px-1 py-0.5 rounded-DEFAULT text-primary">Enter ↵</span> to commit to ledger
+      </div>
+</div>
+<form class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-space-sm items-end" onsubmit="event.preventDefault();">
+<!-- Date -->
+<div class="lg:col-span-2 flex flex-col gap-1">
+<label class="font-label-caps text-label-caps text-on-surface-variant">ENTRY DATE</label>
+<div class="bg-surface-container-lowest px-space-sm py-2 rounded-DEFAULT flex items-center justify-between">
+<input class="bg-transparent text-primary font-financial-row text-financial-row tabular-nums w-full focus:outline-none" type="text" value="2024-11-15"/>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">event</span>
+</div>
+</div>
+<!-- Description -->
+<div class="lg:col-span-3 flex flex-col gap-1">
+<label class="font-label-caps text-label-caps text-on-surface-variant">NARRATIVE / BENEFICIARY</label>
+<input class="bg-surface-container-lowest px-space-sm py-2 rounded-DEFAULT text-primary font-body-sm text-body-sm placeholder:text-on-surface-variant focus:outline-none" placeholder="e.g. Blue Tokai Coffee Roasters" type="text"/>
+</div>
+<!-- Debit Account -->
+<div class="lg:col-span-2 flex flex-col gap-1">
+<label class="font-label-caps text-label-caps text-on-surface-variant">DEBIT LEG (DR.)</label>
+<select class="bg-surface-container-lowest px-space-sm py-2 rounded-DEFAULT text-primary font-financial-row text-financial-row focus:outline-none cursor-pointer">
+<option>Expenses:Dining</option>
+<option>Expenses:Groceries</option>
+<option>Liabilities:Axis Magnus</option>
+<option>Assets:Investments:MutualFunds</option>
+<option>Expenses:Utilities</option>
+</select>
+</div>
+<!-- Credit Account -->
+<div class="lg:col-span-2 flex flex-col gap-1">
+<label class="font-label-caps text-label-caps text-on-surface-variant">CREDIT LEG (CR.)</label>
+<select class="bg-surface-container-lowest px-space-sm py-2 rounded-DEFAULT text-primary font-financial-row text-financial-row focus:outline-none cursor-pointer">
+<option>Liabilities:Axis Magnus</option>
+<option>Assets:Axis Savings</option>
+<option>Assets:ICICI Savings</option>
+<option>Revenue:Consulting Retainer</option>
+</select>
+</div>
+<!-- Amount -->
+<div class="lg:col-span-2 flex flex-col gap-1">
+<label class="font-label-caps text-label-caps text-on-surface-variant">AMOUNT (INR)</label>
+<div class="bg-surface-container-lowest px-space-sm py-2 rounded-DEFAULT flex items-center">
+<span class="font-financial-row text-financial-row text-on-surface-variant mr-1">₹</span>
+<input class="bg-transparent text-primary font-financial-row text-financial-row tabular-nums w-full focus:outline-none text-right" placeholder="0.00" type="text"/>
+</div>
+</div>
+<!-- Submit / Split Action -->
+<div class="lg:col-span-1 flex items-center gap-1">
+<button class="p-2 bg-surface-container-high hover:bg-surface-variant text-on-surface rounded-DEFAULT transition-colors" onclick="document.getElementById('modal-post-journal').classList.remove('hidden')" title="Add Complex Split Rows" type="button">
+<span class="material-symbols-outlined text-[20px]">alt_route</span>
+</button>
+<button class="w-full py-2 bg-primary hover:bg-secondary text-on-primary rounded-DEFAULT flex items-center justify-center transition-colors" title="Post Entry Immediately" type="submit">
+<span class="material-symbols-outlined text-[20px]">keyboard_return</span>
+</button>
+</div>
+</form>
+</div>
+<!-- Ledger Metrics Strip -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-space-md mb-space-lg">
+<div class="bg-surface-container-lowest p-space-md rounded-DEFAULT flex flex-col justify-between shadow-sm">
+<div class="flex items-center justify-between text-on-surface-variant font-label-caps text-label-caps">
+<span>TOTAL JOURNAL VOLUME (NOV)</span>
+<span class="material-symbols-outlined text-[16px]">receipt_long</span>
+</div>
+<div class="mt-space-sm">
+<span class="font-financial-display text-financial-display text-primary tabular-nums tracking-tight">₹ 6,70,540.00</span>
+<div class="flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant mt-1">
+<span>142 TRANSACTIONS</span>
+<span>100% BALANCED</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-DEFAULT flex flex-col justify-between shadow-sm">
+<div class="flex items-center justify-between text-on-surface-variant font-label-caps text-label-caps">
+<span>NET DR. ACCRUALS</span>
+<span class="material-symbols-outlined text-[16px]">trending_up</span>
+</div>
+<div class="mt-space-sm">
+<span class="font-financial-display text-financial-display text-primary tabular-nums tracking-tight">₹ 4,35,000.00</span>
+<div class="flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant mt-1">
+<span>ASSETS &amp; INVESTMENTS</span>
+<span class="text-primary">+18.4% MOM</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-DEFAULT flex flex-col justify-between shadow-sm">
+<div class="flex items-center justify-between text-on-surface-variant font-label-caps text-label-caps">
+<span>LIABILITY REDUCTION</span>
+<span class="material-symbols-outlined text-[16px]">payments</span>
+</div>
+<div class="mt-space-sm">
+<span class="font-financial-display text-financial-display text-primary tabular-nums tracking-tight">₹ 1,87,400.00</span>
+<div class="flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant mt-1">
+<span>PRINCIPAL &amp; CC RUNOFF</span>
+<span>ON SCHEDULE</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-DEFAULT flex flex-col justify-between shadow-sm">
+<div class="flex items-center justify-between text-on-surface-variant font-label-caps text-label-caps">
+<span>LEDGER INTEGRITY</span>
+<span class="material-symbols-outlined text-[16px]">gavel</span>
+</div>
+<div class="mt-space-sm">
+<div class="flex items-baseline gap-2">
+<span class="font-financial-display text-financial-display text-primary tabular-nums tracking-tight">ZERO-DIFF</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">[0.00 ₹]</span>
+</div>
+<div class="flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant mt-1">
+<span>SHA-256 TREE VERIFIED</span>
+<span class="text-primary">OK</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Comprehensive Double-Entry Journal Table -->
+<div class="bg-surface-container-lowest rounded-DEFAULT shadow-xl overflow-hidden">
+<!-- Table Meta Bar -->
+<div class="px-space-md py-space-sm bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-caps text-label-caps text-primary tracking-widest uppercase">TRANSACTION JOURNAL JOURNAL_2024_11.DAT</span>
+<span class="bg-surface-container-high px-1.5 py-0.5 rounded-DEFAULT font-label-sm text-label-sm text-on-surface-variant">142 ROWS RECORDED</span>
+</div>
+<div class="flex items-center gap-space-sm text-on-surface-variant font-label-sm text-label-sm">
+<span>SORT: DESCENDING DATE</span>
+<span>•</span>
+<span>PAGE 1 OF 12</span>
+</div>
+</div>
+<div class="w-full overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-lowest text-on-surface-variant font-label-caps text-label-caps">
+<th class="py-space-sm px-space-md font-semibold">TX ID &amp; DATE</th>
+<th class="py-space-sm px-space-md font-semibold">NARRATIVE &amp; COUNTERPARTY</th>
+<th class="py-space-sm px-space-md font-semibold">DEBIT LEG (ACCOUNT / AMOUNT)</th>
+<th class="py-space-sm px-space-md font-semibold">CREDIT LEG (ACCOUNT / AMOUNT)</th>
+<th class="py-space-sm px-space-md font-semibold">CATEGORY &amp; TAG</th>
+<th class="py-space-sm px-space-md font-semibold">AUDIT REF</th>
+<th class="py-space-sm px-space-md font-semibold text-right">ACTION</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-high font-body-sm text-body-sm">
+<!-- Row 1: Zepto Instant Grocery with split preview -->
+<tr class="hover:bg-surface-container-low/60 transition-colors group">
+<td class="py-space-md px-space-md align-top">
+<div class="flex flex-col">
+<span class="font-financial-row text-financial-row text-primary font-medium">14 Nov 2024</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">TXN_994821</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-top">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-body-md text-body-md text-primary font-medium">Zepto Instant Grocery</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">[SPLIT: 2 LEGS]</span>
+</div>
+<div class="flex flex-col text-on-surface-variant font-label-sm text-label-sm mt-1 gap-0.5">
+<span>↳ ₹1,400.00 Fresh Food &amp; Produce</span>
+<span>↳ ₹440.00 Kitchen Essentials</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md align-top">
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center justify-between gap-space-sm font-financial-row text-financial-row text-primary">
+<span>Dr. Expenses:Groceries</span>
+<span class="tabular-nums font-semibold">₹ 1,840.00</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Class: Domestic Sustenance</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-top">
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center justify-between gap-space-sm font-financial-row text-financial-row text-primary">
+<span>Cr. Liabilities:Axis Magnus</span>
+<span class="tabular-nums font-semibold">₹ 1,840.00</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Revolving CC // 4182</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-top">
+<div class="flex flex-col gap-1 items-start">
+<span class="bg-surface-container-high px-space-xs py-0.5 rounded-DEFAULT font-label-sm text-label-sm text-primary">LIVING</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Quick Commerce</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-top">
+<div class="flex items-center gap-1 font-label-sm text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[15px] text-primary">receipt</span>
+<span class="hover:text-primary cursor-pointer truncate max-w-[90px]">INV-ZEP-8842</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-top text-right">
+<div class="flex items-center justify-end gap-1">
+<span class="px-1.5 py-0.5 bg-surface-container rounded-DEFAULT font-label-sm text-label-sm text-primary">[POSTED]</span>
+<button class="p-1 hover:text-primary text-on-surface-variant transition-colors" title="Inspect Ledger Voucher" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2: CC Settlement -->
+<tr class="hover:bg-surface-container-low/60 transition-colors group">
+<td class="py-space-md px-space-md align-top">
+<div class="flex flex-col">
+<span class="font-financial-row text-financial-row text-primary font-medium">12 Nov 2024</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">TXN_994819</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-top">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-body-md text-body-md text-primary font-medium">Axis Magnus CC Bill Settlement</span>
+<span class="px-1.5 py-0.2 bg-surface-container rounded-DEFAULT font-label-sm text-label-sm text-primary">[CLEARED]</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">Auto-debit clearing via Axis Treasury NetBanking</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-top">
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center justify-between gap-space-sm font-financial-row text-financial-row text-primary">
+<span>Dr. Liabilities:Axis Magnus</span>
+<span class="tabular-nums font-semibold">₹ 1,42,800.00</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Extinguishment of Short Term Debt</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-top">
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center justify-between gap-space-sm font-financial-row text-financial-row text-primary">
+<span>Cr. Assets:Axis Savings</span>
+<span class="tabular-nums font-semibold">₹ 1,42,800.00</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">A/C ...4920</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-top">
+<div class="flex flex-col gap-1 items-start">
+<span class="bg-surface-container-high px-space-xs py-0.5 rounded-DEFAULT font-label-sm text-label-sm text-primary">LIABILITY</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Card Payout</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-top">
+<div class="flex items-center gap-1 font-label-sm text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[15px] text-primary">verified</span>
+<span class="hover:text-primary cursor-pointer truncate max-w-[90px]">AXS-UTR-7719</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-top text-right">
+<div class="flex items-center justify-end gap-1">
+<span class="px-1.5 py-0.5 bg-surface-container rounded-DEFAULT font-label-sm text-label-sm text-primary">[RECONCILED]</span>
+<button class="p-1 hover:text-primary text-on-surface-variant transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3: Monthly Home Loan EMI (Split Entry) -->
+<tr class="hover:bg-surface-container-low/60 transition-colors bg-surface-container-lowest">
+<td class="py-space-md px-space-md align-top">
+<div class="flex flex-col">
+<span class="font-financial-row text-financial-row text-primary font-medium">10 Nov 2024</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">TXN_994790</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-top">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-body-md text-body-md text-primary font-medium">Monthly Home Loan EMI</span>
+<span class="bg-surface-variant text-primary px-1.5 py-0.5 rounded-DEFAULT font-label-sm text-label-sm">COMPOUND SPLIT</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">LIC HFL A/C #7890214890 - Bengaluru Penthouse</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-top">
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between gap-space-sm font-financial-row text-financial-row text-primary bg-surface-container-low/40 p-1 rounded-DEFAULT">
+<span class="font-mono text-[12px]">Dr. Liabilities:LIC Principal</span>
+<span class="tabular-nums font-semibold">₹ 28,400.00</span>
+</div>
+<div class="flex items-center justify-between gap-space-sm font-financial-row text-financial-row text-primary bg-surface-container-low/40 p-1 rounded-DEFAULT">
+<span class="font-mono text-[12px]">Dr. Expenses:Loan Interest</span>
+<span class="tabular-nums font-semibold">₹ 25,800.00</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant font-label-sm text-label-sm">
+<span>TOTAL DEBIT SUM:</span>
+<span class="font-financial-row text-financial-row text-primary tabular-nums">₹ 54,200.00</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md align-top">
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center justify-between gap-space-sm font-financial-row text-financial-row text-primary">
+<span>Cr. Assets:ICICI Savings</span>
+<span class="tabular-nums font-semibold">₹ 54,200.00</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Primary Escrow Account ...0091</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-top">
+<div class="flex flex-col gap-1 items-start">
+<span class="bg-surface-container-high px-space-xs py-0.5 rounded-DEFAULT font-label-sm text-label-sm text-primary">EMI / MORTGAGE</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Tax Sec 24 &amp; 80C</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-top">
+<div class="flex items-center gap-1 font-label-sm text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[15px] text-primary">description</span>
+<span class="hover:text-primary cursor-pointer truncate max-w-[90px]">LIC-STMT-NOV</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-top text-right">
+<div class="flex items-center justify-end gap-1">
+<span class="px-1.5 py-0.5 bg-surface-container rounded-DEFAULT font-label-sm text-label-sm text-primary">[RECONCILED]</span>
+<button class="p-1 hover:text-primary text-on-surface-variant transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 4: Monthly Tech Consulting Income -->
+<tr class="hover:bg-surface-container-low/60 transition-colors group">
+<td class="py-space-md px-space-md align-top">
+<div class="flex flex-col">
+<span class="font-financial-row text-financial-row text-primary font-medium">05 Nov 2024</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">TXN_994712</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-top">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-body-md text-body-md text-primary font-medium">Monthly Tech Consulting Income</span>
+<span class="px-1.5 py-0.2 bg-surface-container rounded-DEFAULT font-label-sm text-label-sm text-primary">[CLEARED]</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">Synthetix Labs Corp // Q4 Architecture Advisory</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-top">
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center justify-between gap-space-sm font-financial-row text-financial-row text-primary">
+<span>Dr. Assets:Axis Savings</span>
+<span class="tabular-nums font-semibold">₹ 3,85,000.00</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Liquid Inflow (Net of TDS ₹42,700)</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-top">
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center justify-between gap-space-sm font-financial-row text-financial-row text-primary">
+<span>Cr. Revenue:Consulting Retainer</span>
+<span class="tabular-nums font-semibold">₹ 3,85,000.00</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Direct Professional Revenue</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-top">
+<div class="flex flex-col gap-1 items-start">
+<span class="bg-surface-container-high px-space-xs py-0.5 rounded-DEFAULT font-label-sm text-label-sm text-primary">SALARY / REV</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Retainer Inv #049</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-top">
+<div class="flex items-center gap-1 font-label-sm text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[15px] text-primary">attach_file</span>
+<span class="hover:text-primary cursor-pointer truncate max-w-[90px]">INV-SYN-2024</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-top text-right">
+<div class="flex items-center justify-end gap-1">
+<span class="px-1.5 py-0.5 bg-surface-container rounded-DEFAULT font-label-sm text-label-sm text-primary">[POSTED]</span>
+<button class="p-1 hover:text-primary text-on-surface-variant transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 5: Mutual Fund SIP PPFAS -->
+<tr class="hover:bg-surface-container-low/60 transition-colors group">
+<td class="py-space-md px-space-md align-top">
+<div class="flex flex-col">
+<span class="font-financial-row text-financial-row text-primary font-medium">03 Nov 2024</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">TXN_994695</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-top">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-body-md text-body-md text-primary font-medium">MF SIP: Parag Parikh Flexi Cap</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">BSE STAR MF Nach Mandate #NACH_9942</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-top">
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center justify-between gap-space-sm font-financial-row text-financial-row text-primary">
+<span>Dr. Assets:Investments:MF</span>
+<span class="tabular-nums font-semibold">₹ 50,000.00</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Folio #10294829 // NAV: ₹78.42</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-top">
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center justify-between gap-space-sm font-financial-row text-financial-row text-primary">
+<span>Cr. Assets:Axis Savings</span>
+<span class="tabular-nums font-semibold">₹ 50,000.00</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Auto Debit Mandate</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-top">
+<div class="flex flex-col gap-1 items-start">
+<span class="bg-surface-container-high px-space-xs py-0.5 rounded-DEFAULT font-label-sm text-label-sm text-primary">INVESTMENT</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Equity Growth</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-top">
+<div class="flex items-center gap-1 font-label-sm text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[15px] text-primary">feed</span>
+<span class="hover:text-primary cursor-pointer truncate max-w-[90px]">PPF-CN-990</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-top text-right">
+<div class="flex items-center justify-end gap-1">
+<span class="px-1.5 py-0.5 bg-surface-container rounded-DEFAULT font-label-sm text-label-sm text-primary">[RECONCILED]</span>
+<button class="p-1 hover:text-primary text-on-surface-variant transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 6: Tata Safari Auto Loan EMI (Split Entry) -->
+<tr class="hover:bg-surface-container-low/60 transition-colors bg-surface-container-lowest">
+<td class="py-space-md px-space-md align-top">
+<div class="flex flex-col">
+<span class="font-financial-row text-financial-row text-primary font-medium">01 Nov 2024</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">TXN_994640</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-top">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-body-md text-body-md text-primary font-medium">Tata Safari Auto Loan EMI</span>
+<span class="bg-surface-variant text-primary px-1.5 py-0.5 rounded-DEFAULT font-label-sm text-label-sm">COMPOUND SPLIT</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">Axis Finance Auto Division // Installment 24 of 60</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-top">
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between gap-space-sm font-financial-row text-financial-row text-primary bg-surface-container-low/40 p-1 rounded-DEFAULT">
+<span class="font-mono text-[12px]">Dr. Liabilities:Axis Auto Loan</span>
+<span class="tabular-nums font-semibold">₹ 16,200.00</span>
+</div>
+<div class="flex items-center justify-between gap-space-sm font-financial-row text-financial-row text-primary bg-surface-container-low/40 p-1 rounded-DEFAULT">
+<span class="font-mono text-[12px]">Dr. Expenses:Car Interest</span>
+<span class="tabular-nums font-semibold">₹ 5,900.00</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant font-label-sm text-label-sm">
+<span>TOTAL DEBIT SUM:</span>
+<span class="font-financial-row text-financial-row text-primary tabular-nums">₹ 22,100.00</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md align-top">
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center justify-between gap-space-sm font-financial-row text-financial-row text-primary">
+<span>Cr. Assets:Axis Savings</span>
+<span class="tabular-nums font-semibold">₹ 22,100.00</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Auto Debit Schedule #7712</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-top">
+<div class="flex flex-col gap-1 items-start">
+<span class="bg-surface-container-high px-space-xs py-0.5 rounded-DEFAULT font-label-sm text-label-sm text-primary">EMI / AUTO</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Vehicle Amort</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-top">
+<div class="flex items-center gap-1 font-label-sm text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[15px] text-primary">folder_open</span>
+<span class="hover:text-primary cursor-pointer truncate max-w-[90px]">LOAN-AF-551</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-top text-right">
+<div class="flex items-center justify-end gap-1">
+<span class="px-1.5 py-0.5 bg-surface-container rounded-DEFAULT font-label-sm text-label-sm text-primary">[RECONCILED]</span>
+<button class="p-1 hover:text-primary text-on-surface-variant transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination & Journal Statistics Footer -->
+<div class="p-space-md bg-surface-container-low flex flex-col sm:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<span class="font-label-sm text-label-sm text-on-surface-variant">SHOWING 1 TO 6 OF 142 ENTRIES</span>
+<div class="flex items-center gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant">PER PAGE:</span>
+<select class="bg-surface-container-lowest text-primary font-label-sm text-label-sm px-space-xs py-0.5 rounded-DEFAULT focus:outline-none cursor-pointer">
+<option>25</option>
+<option>50</option>
+<option>100</option>
+</select>
+</div>
+</div>
+<div class="flex items-center gap-1">
+<button class="px-space-md py-1 bg-surface-container-lowest text-on-surface-variant hover:text-primary rounded-DEFAULT font-label-sm text-label-sm transition-colors" disabled="" type="button">PREVIOUS</button>
+<button class="px-space-sm py-1 bg-primary text-on-primary rounded-DEFAULT font-label-caps text-label-caps font-semibold" type="button">1</button>
+<button class="px-space-sm py-1 bg-surface-container-lowest text-on-surface-variant hover:text-primary rounded-DEFAULT font-label-sm text-label-sm transition-colors" type="button">2</button>
+<button class="px-space-sm py-1 bg-surface-container-lowest text-on-surface-variant hover:text-primary rounded-DEFAULT font-label-sm text-label-sm transition-colors" type="button">3</button>
+<span class="px-space-xs text-on-surface-variant font-label-sm text-label-sm">...</span>
+<button class="px-space-sm py-1 bg-surface-container-lowest text-on-surface-variant hover:text-primary rounded-DEFAULT font-label-sm text-label-sm transition-colors" type="button">12</button>
+<button class="px-space-md py-1 bg-surface-container-lowest text-on-surface-variant hover:text-primary rounded-DEFAULT font-label-sm text-label-sm transition-colors" type="button">NEXT</button>
+</div>
+</div>
+</div>
+<!-- Double-Entry Posting Modal overlay state showcase -->
+<div class="fixed inset-0 z-50 flex items-center justify-center p-space-md bg-surface-container-lowest/80 backdrop-blur-md hidden" id="modal-post-journal">
+<div class="bg-surface-container-lowest w-full max-w-4xl rounded-DEFAULT shadow-2xl overflow-hidden flex flex-col max-h-[921px]">
+<!-- Modal Header -->
+<div class="px-space-xl py-space-lg bg-surface-container-low flex items-center justify-between">
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center gap-space-xs font-label-caps text-label-caps text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-primary">library_books</span>
+<span>VOUCHER POSTING ENGINE // DOUBLE-ENTRY RECORD</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-primary">Post Balanced Split Journal Voucher</h2>
+</div>
+<button class="p-1.5 text-on-surface-variant hover:text-primary transition-colors" onclick="document.getElementById('modal-post-journal').classList.add('hidden')" type="button">
+<span class="material-symbols-outlined text-[24px]">close</span>
+</button>
+</div>
+<!-- Modal Body -->
+<div class="p-space-xl overflow-y-auto flex flex-col gap-space-lg">
+<!-- Voucher Meta Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<div class="flex flex-col gap-1">
+<label class="font-label-caps text-label-caps text-on-surface-variant">EFFECTIVE POSTING DATE</label>
+<input class="bg-surface-container-low px-space-md py-2 rounded-DEFAULT text-primary font-financial-row text-financial-row focus:outline-none" type="date" value="2024-11-15"/>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-caps text-label-caps text-on-surface-variant">VOUCHER NUMBER</label>
+<input class="bg-surface-container-low px-space-md py-2 rounded-DEFAULT text-on-surface-variant font-financial-row text-financial-row focus:outline-none" readonly="" type="text" value="JV-2024-11-0089"/>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-caps text-label-caps text-on-surface-variant">CURRENCY IDENTIFIER</label>
+<div class="bg-surface-container-low px-space-md py-2 rounded-DEFAULT text-primary font-financial-row text-financial-row flex justify-between items-center">
+<span>INR (₹) - Indian Rupee</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">BASE BOOK</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-caps text-label-caps text-on-surface-variant">TRANSACTION NARRATIVE / AUDIT EXPLANATION</label>
+<input class="bg-surface-container-low px-space-md py-2 rounded-DEFAULT text-primary font-body-sm text-body-sm focus:outline-none" type="text" value="Tata Safari Maintenance &amp; Annual Insurance Split Allocation"/>
+</div>
+<!-- Split Legs Builder -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-primary tracking-wider uppercase">LEDGER LEGS ALLOCATION</span>
+<button class="flex items-center gap-1 font-label-caps text-label-caps text-primary hover:text-on-surface-variant transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">add_circle</span>
+<span>ADD SPLIT LINE</span>
+</button>
+</div>
+<!-- Split Rows Table -->
+<div class="bg-surface-container-low rounded-DEFAULT overflow-hidden">
+<table class="w-full text-left">
+<thead>
+<tr class="bg-surface-container text-on-surface-variant font-label-caps text-label-caps">
+<th class="py-2 px-space-md">LEG</th>
+<th class="py-2 px-space-md">LEDGER ACCOUNT</th>
+<th class="py-2 px-space-md">MEMO / NOTE</th>
+<th class="py-2 px-space-md text-right">DEBIT (DR.)</th>
+<th class="py-2 px-space-md text-right">CREDIT (CR.)</th>
+<th class="py-2 px-space-sm text-center"></th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container font-financial-row text-financial-row text-primary">
+<!-- Leg 1 -->
+<tr>
+<td class="py-2 px-space-md font-label-caps text-label-caps text-on-surface-variant">LEG 01</td>
+<td class="py-2 px-space-md">
+<select class="bg-surface-container-lowest text-primary px-space-sm py-1 rounded-DEFAULT text-financial-row w-full focus:outline-none">
+<option selected="">Expenses:Auto:Maintenance</option>
+<option>Expenses:Auto:Insurance</option>
+<option>Assets:Axis Savings</option>
+</select>
+</td>
+<td class="py-2 px-space-md">
+<input class="bg-surface-container-lowest text-on-surface text-body-sm px-space-sm py-1 rounded-DEFAULT w-full focus:outline-none" type="text" value="30,000km periodic service"/>
+</td>
+<td class="py-2 px-space-md text-right">
+<input class="bg-surface-container-lowest text-primary tabular-nums text-financial-row px-space-sm py-1 rounded-DEFAULT text-right w-28 focus:outline-none" type="text" value="18,500.00"/>
+</td>
+<td class="py-2 px-space-md text-right">
+<span class="text-on-surface-variant">—</span>
+</td>
+<td class="py-2 px-space-sm text-center">
+<button class="text-on-surface-variant hover:text-primary" type="button"><span class="material-symbols-outlined text-[16px]">close</span></button>
+</td>
+</tr>
+<!-- Leg 2 -->
+<tr>
+<td class="py-2 px-space-md font-label-caps text-label-caps text-on-surface-variant">LEG 02</td>
+<td class="py-2 px-space-md">
+<select class="bg-surface-container-lowest text-primary px-space-sm py-1 rounded-DEFAULT text-financial-row w-full focus:outline-none">
+<option>Expenses:Auto:Maintenance</option>
+<option selected="">Expenses:Auto:Insurance</option>
+<option>Assets:Axis Savings</option>
+</select>
+</td>
+<td class="py-2 px-space-md">
+<input class="bg-surface-container-lowest text-on-surface text-body-sm px-space-sm py-1 rounded-DEFAULT w-full focus:outline-none" type="text" value="HDFC ERGO Comprehensive Policy"/>
+</td>
+<td class="py-2 px-space-md text-right">
+<input class="bg-surface-container-lowest text-primary tabular-nums text-financial-row px-space-sm py-1 rounded-DEFAULT text-right w-28 focus:outline-none" type="text" value="32,400.00"/>
+</td>
+<td class="py-2 px-space-md text-right">
+<span class="text-on-surface-variant">—</span>
+</td>
+<td class="py-2 px-space-sm text-center">
+<button class="text-on-surface-variant hover:text-primary" type="button"><span class="material-symbols-outlined text-[16px]">close</span></button>
+</td>
+</tr>
+<!-- Leg 3 -->
+<tr>
+<td class="py-2 px-space-md font-label-caps text-label-caps text-on-surface-variant">LEG 03</td>
+<td class="py-2 px-space-md">
+<select class="bg-surface-container-lowest text-primary px-space-sm py-1 rounded-DEFAULT text-financial-row w-full focus:outline-none">
+<option>Expenses:Auto:Maintenance</option>
+<option>Expenses:Auto:Insurance</option>
+<option selected="">Assets:Axis Savings</option>
+</select>
+</td>
+<td class="py-2 px-space-md">
+<input class="bg-surface-container-lowest text-on-surface text-body-sm px-space-sm py-1 rounded-DEFAULT w-full focus:outline-none" type="text" value="Settlement via Axis UPI"/>
+</td>
+<td class="py-2 px-space-md text-right">
+<span class="text-on-surface-variant">—</span>
+</td>
+<td class="py-2 px-space-md text-right">
+<input class="bg-surface-container-lowest text-primary tabular-nums text-financial-row px-space-sm py-1 rounded-DEFAULT text-right w-28 focus:outline-none" type="text" value="50,900.00"/>
+</td>
+<td class="py-2 px-space-sm text-center">
+<button class="text-on-surface-variant hover:text-primary" type="button"><span class="material-symbols-outlined text-[16px]">close</span></button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Real-Time Balancing Bar (Zero-difference indicator) -->
+<div class="bg-surface-container p-space-md rounded-DEFAULT flex flex-col md:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="flex items-center justify-center w-8 h-8 rounded-DEFAULT bg-primary text-on-primary">
+<span class="material-symbols-outlined text-[20px]">done_all</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-primary tracking-wider">DOUBLE-ENTRY MATHEMATICAL EQUILIBRIUM ACHIEVED</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Calculated Difference: ₹ 0.00 (Debit == Credit)</span>
+</div>
+</div>
+<div class="flex items-center gap-space-lg text-right">
+<div>
+<div class="font-label-caps text-label-caps text-on-surface-variant">TOTAL DEBITS</div>
+<div class="font-financial-row text-financial-row text-primary tabular-nums font-semibold">₹ 50,900.00</div>
+</div>
+<div>
+<div class="font-label-caps text-label-caps text-on-surface-variant">TOTAL CREDITS</div>
+<div class="font-financial-row text-financial-row text-primary tabular-nums font-semibold">₹ 50,900.00</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Modal Footer -->
+<div class="px-space-xl py-space-md bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px]">lock</span>
+<span>CRYPTOGRAPHIC HASH GENERATED UPON COMMIT</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="px-space-lg py-2 bg-surface-container hover:bg-surface-container-high text-on-surface rounded-DEFAULT font-label-caps text-label-caps transition-colors" onclick="document.getElementById('modal-post-journal').classList.add('hidden')" type="button">
+            CANCEL
+          </button>
+<button class="px-space-xl py-2 bg-primary hover:bg-secondary text-on-primary rounded-DEFAULT font-label-caps text-label-caps font-semibold shadow-md transition-all" onclick="document.getElementById('modal-post-journal').classList.add('hidden')" type="button">
+            CONFIRM &amp; POST VOUCHER
+          </button>
+</div>
+</div>
+</div>
+</div>
+</div></main></div></body></html>

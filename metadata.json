@@ -1,0 +1,6 @@
+{
+  "name": "Monolith Ledger",
+  "description": "Double-entry personal wealth, institutional accounts, and financial ledger.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

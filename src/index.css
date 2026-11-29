@@ -1,0 +1,98 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --ml-background: #f6f6f5;
+  --ml-surface: #f6f6f5;
+  --ml-surface-dim: #ececea;
+  --ml-surface-container-lowest: #ffffff;
+  --ml-surface-container-low: #f1f1ef;
+  --ml-surface-container: #e8e8e5;
+  --ml-surface-container-high: #dededb;
+  --ml-surface-container-highest: #d2d2ce;
+  --ml-surface-bright: #c5c5c0;
+  --ml-primary: #131313;
+  --ml-on-primary: #ffffff;
+  --ml-secondary: #3f3f3e;
+  --ml-on-secondary: #ffffff;
+  --ml-on-surface: #161615;
+  --ml-on-surface-variant: #575859;
+  --ml-outline-variant: #c8cacb;
+  --ml-outline: #747778;
+}
+
+.dark {
+  --ml-background: #131313;
+  --ml-surface: #131313;
+  --ml-surface-dim: #131313;
+  --ml-surface-container-lowest: #0e0e0e;
+  --ml-surface-container-low: #1c1b1b;
+  --ml-surface-container: #201f1f;
+  --ml-surface-container-high: #2a2a2a;
+  --ml-surface-container-highest: #353534;
+  --ml-surface-bright: #3a3939;
+  --ml-primary: #ffffff;
+  --ml-on-primary: #1a1c1c;
+  --ml-secondary: #c7c6c6;
+  --ml-on-secondary: #2f3031;
+  --ml-on-surface: #e5e2e1;
+  --ml-on-surface-variant: #b8bbbc;
+  --ml-outline-variant: #444748;
+  --ml-outline: #8e9192;
+}
+
+@theme {
+  --color-background: var(--ml-background);
+  --color-surface: var(--ml-surface);
+  --color-surface-dim: var(--ml-surface-dim);
+  --color-surface-container-lowest: var(--ml-surface-container-lowest);
+  --color-surface-container-low: var(--ml-surface-container-low);
+  --color-surface-container: var(--ml-surface-container);
+  --color-surface-container-high: var(--ml-surface-container-high);
+  --color-surface-container-highest: var(--ml-surface-container-highest);
+  --color-surface-bright: var(--ml-surface-bright);
+  --color-primary: var(--ml-primary);
+  --color-on-primary: var(--ml-on-primary);
+  --color-secondary: var(--ml-secondary);
+  --color-on-secondary: var(--ml-on-secondary);
+  --color-on-surface: var(--ml-on-surface);
+  --color-on-surface-variant: var(--ml-on-surface-variant);
+  --color-outline-variant: var(--ml-outline-variant);
+  --color-outline: var(--ml-outline);
+
+  --font-display: "Manrope", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-sans);
+    background-color: var(--ml-background);
+    color: var(--ml-on-surface);
+    overscroll-behavior: none;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--ml-outline-variant) 60%, transparent);
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ml-outline);
+}

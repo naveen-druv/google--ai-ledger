@@ -1,0 +1,64 @@
+Build this multi-screen app with the following navigation flow.
+
+## Prototype Navigation Spec
+
+### Screens
+1. Overview - Net Worth & Wealth Dashboard — Initial Screen
+2. Monolith Ledger - Interactive Prototype
+3. Accounts & Loans - Institutional Hierarchy
+4. Security & Sessions - Vault Protection
+5. Import Statements - Staging Review & Ingestion
+6. Double-Entry Ledger - General Journal & Audits
+7. Categories & Budgets - Chart of Accounts
+
+### Navigation Flow
+- Import Statements - Staging Review & Ingestion:
+  - Element (xpath: `//nav//a[@data-path='overview']`) → Overview - Net Worth & Wealth Dashboard (none transition)
+  - Element (xpath: `//nav//a[@data-path='accounts-and-loans']`) → Accounts & Loans - Institutional Hierarchy (none transition)
+  - Element (xpath: `//nav//a[@data-path='double-entry-ledger']`) → Double-Entry Ledger - General Journal & Audits (none transition)
+  - Element (xpath: `//nav//a[@data-path='categories-and-budgets']`) → Categories & Budgets - Chart of Accounts (none transition)
+  - Element (xpath: `//nav//a[@data-path='security-and-profile']`) → Security & Sessions - Vault Protection (none transition)
+- Accounts & Loans - Institutional Hierarchy:
+  - Element (xpath: `//nav//a[@data-path='overview']`) → Overview - Net Worth & Wealth Dashboard (none transition)
+  - Element (xpath: `//nav//a[@data-path='double-entry-ledger']`) → Double-Entry Ledger - General Journal & Audits (none transition)
+  - Element (xpath: `//nav//a[@data-path='import-statements']`) → Import Statements - Staging Review & Ingestion (none transition)
+  - Element (xpath: `//nav//a[@data-path='categories-and-budgets']`) → Categories & Budgets - Chart of Accounts (none transition)
+  - Element (xpath: `//nav//a[@data-path='security-and-profile']`) → Security & Sessions - Vault Protection (none transition)
+  - Element (xpath: `//a[contains(., 'OPEN IN FULL DOUBLE-ENTRY JOURNAL')]`) → Double-Entry Ledger - General Journal & Audits (push transition)
+- Security & Sessions - Vault Protection:
+  - Element (xpath: `//nav//a[@data-path='overview']`) → Overview - Net Worth & Wealth Dashboard (none transition)
+  - Element (xpath: `//nav//a[@data-path='accounts-and-loans']`) → Accounts & Loans - Institutional Hierarchy (none transition)
+  - Element (xpath: `//nav//a[@data-path='double-entry-ledger']`) → Double-Entry Ledger - General Journal & Audits (none transition)
+  - Element (xpath: `//nav//a[@data-path='import-statements']`) → Import Statements - Staging Review & Ingestion (none transition)
+  - Element (xpath: `//nav//a[@data-path='categories-and-budgets']`) → Categories & Budgets - Chart of Accounts (none transition)
+- Double-Entry Ledger - General Journal & Audits:
+  - Element (xpath: `//nav//a[@data-path='overview']`) → Overview - Net Worth & Wealth Dashboard (none transition)
+  - Element (xpath: `//nav//a[@data-path='accounts-and-loans']`) → Accounts & Loans - Institutional Hierarchy (none transition)
+  - Element (xpath: `//nav//a[@data-path='import-statements']`) → Import Statements - Staging Review & Ingestion (none transition)
+  - Element (xpath: `//nav//a[@data-path='categories-and-budgets']`) → Categories & Budgets - Chart of Accounts (none transition)
+  - Element (xpath: `//nav//a[@data-path='security-and-profile']`) → Security & Sessions - Vault Protection (none transition)
+- Categories & Budgets - Chart of Accounts:
+  - Element (xpath: `//nav//a[@data-path='overview']`) → Overview - Net Worth & Wealth Dashboard (none transition)
+  - Element (xpath: `//nav//a[@data-path='accounts-and-loans']`) → Accounts & Loans - Institutional Hierarchy (none transition)
+  - Element (xpath: `//nav//a[@data-path='double-entry-ledger']`) → Double-Entry Ledger - General Journal & Audits (none transition)
+  - Element (xpath: `//nav//a[@data-path='import-statements']`) → Import Statements - Staging Review & Ingestion (none transition)
+  - Element (xpath: `//nav//a[@data-path='security-and-profile']`) → Security & Sessions - Vault Protection (none transition)
+- Overview - Net Worth & Wealth Dashboard:
+  - Element (xpath: `//nav//a[@data-path='accounts-and-loans']`) → Accounts & Loans - Institutional Hierarchy (none transition)
+  - Element (xpath: `//nav//a[@data-path='double-entry-ledger']`) → Double-Entry Ledger - General Journal & Audits (none transition)
+  - Element (xpath: `//nav//a[@data-path='import-statements']`) → Import Statements - Staging Review & Ingestion (none transition)
+  - Element (xpath: `//nav//a[@data-path='categories-and-budgets']`) → Categories & Budgets - Chart of Accounts (none transition)
+  - Element (xpath: `//nav//a[@data-path='security-and-profile']`) → Security & Sessions - Vault Protection (none transition)
+  - Element (xpath: `//a[contains(., 'VIEW ALL ACCOUNTS')]`) → Accounts & Loans - Institutional Hierarchy (push transition)
+  - Element (xpath: `//button[contains(., 'IMPORT STATEMENTS')]`) → Import Statements - Staging Review & Ingestion (push transition)
+  - Element (xpath: `//button[contains(., 'POST JOURNAL')]`) → Double-Entry Ledger - General Journal & Audits (push transition)
+  - Element (xpath: `//a[contains(., 'EXPORT AUDIT LEDGER')]`) → Double-Entry Ledger - General Journal & Audits (push transition)
+- Monolith Ledger - Interactive Prototype:
+  - Element (xpath: `//nav//a[@data-path='overview']`) → Overview - Net Worth & Wealth Dashboard (none transition)
+  - Element (xpath: `//nav//a[@data-path='accounts-and-loans']`) → Accounts & Loans - Institutional Hierarchy (none transition)
+  - Element (xpath: `//nav//a[@data-path='double-entry-ledger']`) → Double-Entry Ledger - General Journal & Audits (none transition)
+  - Element (xpath: `//nav//a[@data-path='import-statements']`) → Import Statements - Staging Review & Ingestion (none transition)
+  - Element (xpath: `//nav//a[@data-path='categories-and-budgets']`) → Categories & Budgets - Chart of Accounts (none transition)
+  - Element (xpath: `//nav//a[@data-path='security-and-profile']`) → Security & Sessions - Vault Protection (none transition)
+
+Make sure the screen are connected as defined in the navigation flow.
